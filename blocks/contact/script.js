@@ -1,4 +1,4 @@
-/* Carte du bloc « Coordonnées et carte » : Leaflet auto-hébergé (inc/map.php), fond CARTO Voyager, repère orange.
+/* Carte du bloc « Coordonnées et carte » : Leaflet auto-hébergé (inc/map.php), fond CARTO Positron, repère orange.
    La carte est décorative pour les lecteurs d'écran (aria-hidden) : l'adresse est donnée en texte à côté. */
 (function () {
 	'use strict';
@@ -7,7 +7,7 @@
 	Array.prototype.forEach.call(nodes, function (el) {
 		var pt = [parseFloat(el.dataset.lat), parseFloat(el.dataset.lng)];
 		var map = window.L.map(el, { scrollWheelZoom: false, keyboard: false, attributionControl: true }).setView(pt, 16);
-		window.L.tileLayer('https://{s}.basemaps.cartocdn.com/rastertiles/voyager/{z}/{x}/{y}{r}.png', {
+		window.L.tileLayer('https://{s}.basemaps.cartocdn.com/light_all/{z}/{x}/{y}{r}.png', {
 			maxZoom: 19,
 			subdomains: 'abcd',
 			attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> &copy; <a href="https://carto.com/attributions">CARTO</a>'

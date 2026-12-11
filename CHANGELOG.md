@@ -4,6 +4,10 @@ Format : [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/) · versionnage
 
 ## [Non publié]
 
+## [0.1.1] — 2026-12-12
+### Corrigé
+- Carte : fond CARTO Positron (`light_all`) au lieu de Voyager, qui affichait « API KEY REQUIRED ».
+
 ## [0.1.0] — 2026-12-11
 ### Ajouté
 - Initialisation du thème à partir de la base Todo ACF (thème Samuel Moreau v0.1.0).
