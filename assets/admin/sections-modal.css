@@ -1,0 +1,81 @@
+/* Todo ACF — modale de choix des sections (backoffice). Couleurs de l'admin WordPress. */
+.todo-sections-modal {
+	width: min(1200px, calc(100vw - 40px));
+	max-height: calc(100vh - 80px);
+	padding: 0;
+	border: 0;
+	border-radius: 4px;
+	box-shadow: 0 10px 40px rgba(0, 0, 0, .3);
+	overflow: hidden;
+	display: none;
+	flex-direction: column;
+}
+.todo-sections-modal[open] { display: flex; }
+.todo-sections-modal::backdrop { background: rgba(0, 0, 0, .7); }
+
+.todo-sections-modal__head {
+	display: flex;
+	align-items: center;
+	gap: 16px;
+	padding: 14px 16px 14px 24px;
+	border-bottom: 1px solid #dcdcde;
+	background: #fff;
+}
+.todo-sections-modal__head h2 { margin: 0; font-size: 18px; line-height: 1.3; flex: 1 1 auto; }
+.todo-sections-modal__search { width: 260px; max-width: 40vw; min-height: 36px; }
+.todo-sections-modal__close {
+	width: 40px; height: 40px; flex: none;
+	border: 0; background: none; cursor: pointer;
+	font-size: 28px; line-height: 1; color: #50575e;
+}
+.todo-sections-modal__close:hover { color: #135e96; }
+
+.todo-sections-modal__body { overflow-y: auto; padding: 20px 24px 24px; background: #f0f0f1; }
+.todo-sections-modal__grid {
+	display: grid;
+	grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+	gap: 16px;
+	margin: 0; padding: 0; list-style: none;
+}
+.todo-sections-modal__grid li { margin: 0; }
+.todo-sections-modal__item {
+	display: flex; flex-direction: column; gap: 4px;
+	width: 100%; height: 100%;
+	padding: 10px 10px 14px;
+	border: 1px solid #dcdcde; border-radius: 4px;
+	background: #fff; color: #1d2327;
+	text-align: center; cursor: pointer;
+	transition: border-color .15s, box-shadow .15s;
+}
+.todo-sections-modal__item:hover:not(:disabled),
+.todo-sections-modal__item:focus-visible {
+	border-color: #2271b1;
+	box-shadow: 0 0 0 1px #2271b1;
+	outline: none;
+}
+.todo-sections-modal__item:disabled { opacity: .5; cursor: not-allowed; }
+
+.todo-sections-modal__thumb {
+	display: block; aspect-ratio: 3 / 2; margin-bottom: 8px;
+	background: #f6f7f7; overflow: hidden;
+}
+.todo-sections-modal__thumb img { display: block; width: 100%; height: 100%; object-fit: cover; }
+.todo-sections-modal__label { font-size: 14px; font-weight: 600; }
+.todo-sections-modal__desc { font-size: 12px; line-height: 1.4; color: #646970; }
+
+/* Bloc sans vignette : cadre barré + nom technique. */
+.todo-sections-modal__placeholder {
+	display: flex; align-items: center; justify-content: center; height: 100%;
+	border: 1px solid #c3c4c7;
+	background:
+		linear-gradient(to top right, transparent calc(50% - .5px), #c3c4c7 50%, transparent calc(50% + .5px)),
+		linear-gradient(to bottom right, transparent calc(50% - .5px), #c3c4c7 50%, transparent calc(50% + .5px)),
+		#fff;
+	font: 11px/1 ui-monospace, Menlo, Consolas, monospace;
+	text-transform: uppercase; letter-spacing: .08em; color: #50575e;
+}
+.todo-sections-modal__empty { margin: 24px 0 0; text-align: center; color: #646970; }
+
+@media (prefers-reduced-motion: reduce) {
+	.todo-sections-modal__item { transition: none; }
+}

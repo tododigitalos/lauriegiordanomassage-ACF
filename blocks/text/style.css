@@ -1,0 +1,6 @@
+/* Bloc Texte */
+.text__inner--narrow { max-width: 48rem; }
+.text__title { margin-bottom: var(--space-5); font-size: clamp(2rem, 1.4rem + 1.8vw, 3rem); font-weight: 300; }
+.text__inner .prose { max-width: none; }
+.text__inner .prose h2 { margin-top: var(--space-6); font-size: 2rem; font-weight: 300; }
+.text__inner .prose h3 { margin-top: var(--space-5); font-size: 1.5rem; }

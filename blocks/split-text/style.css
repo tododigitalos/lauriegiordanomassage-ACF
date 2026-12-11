@@ -1,0 +1,6 @@
+/* Bloc Texte en deux colonnes */
+.split-text__title { font-size: clamp(2rem, 1.4rem + 1.8vw, 3rem); }
+.split-text__body { padding-top: var(--space-5); }
+.split-text__media { margin-top: var(--space-5); }
+.split-text__media img { width: 100%; aspect-ratio: 4 / 5; object-fit: cover; border-radius: var(--radius); }
+@media (max-width: 55.99em) { .split-text__body { padding-top: 0; } }

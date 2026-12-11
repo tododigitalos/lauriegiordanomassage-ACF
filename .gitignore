@@ -1,0 +1,10 @@
+.DS_Store
+*.zip
+zi*
+node_modules/
+*.log
+.idea/
+.vscode/
+*.sql
+*.sql.gz
+.env

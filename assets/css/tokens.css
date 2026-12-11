@@ -1,0 +1,85 @@
+/* Design system Laurie Giordano — repris du site Elementor (demo.lauriegiordanomassage.com, décembre 2026).
+   Polices auto-hébergées (RGPD : aucun appel à Google Fonts). */
+@font-face { font-family: "Newsreader"; font-style: normal; font-weight: 300; font-display: swap; src: url("../fonts/newsreader-latin-300-normal.woff2") format("woff2"); }
+@font-face { font-family: "Newsreader"; font-style: normal; font-weight: 400; font-display: swap; src: url("../fonts/newsreader-latin-400-normal.woff2") format("woff2"); }
+@font-face { font-family: "Newsreader"; font-style: italic; font-weight: 300; font-display: swap; src: url("../fonts/newsreader-latin-300-italic.woff2") format("woff2"); }
+@font-face { font-family: "Newsreader"; font-style: italic; font-weight: 400; font-display: swap; src: url("../fonts/newsreader-latin-400-italic.woff2") format("woff2"); }
+@font-face { font-family: "Mulish"; font-style: normal; font-weight: 400; font-display: swap; src: url("../fonts/mulish-latin-400-normal.woff2") format("woff2"); }
+@font-face { font-family: "Mulish"; font-style: normal; font-weight: 600; font-display: swap; src: url("../fonts/mulish-latin-600-normal.woff2") format("woff2"); }
+@font-face { font-family: "Mulish"; font-style: normal; font-weight: 700; font-display: swap; src: url("../fonts/mulish-latin-700-normal.woff2") format("woff2"); }
+@font-face { font-family: "Mulish"; font-style: italic; font-weight: 400; font-display: swap; src: url("../fonts/mulish-latin-400-italic.woff2") format("woff2"); }
+@font-face { font-family: "DM Sans"; font-style: normal; font-weight: 400; font-display: swap; src: url("../fonts/dm-sans-latin-400-normal.woff2") format("woff2"); }
+@font-face { font-family: "DM Sans"; font-style: normal; font-weight: 500; font-display: swap; src: url("../fonts/dm-sans-latin-500-normal.woff2") format("woff2"); }
+@font-face { font-family: "DM Sans"; font-style: normal; font-weight: 600; font-display: swap; src: url("../fonts/dm-sans-latin-600-normal.woff2") format("woff2"); }
+
+:root {
+	/* Couleurs */
+	--color-ink: #221e1a;          /* texte principal */
+	--color-muted: #5a544c;        /* texte secondaire */
+	--color-cream: #fbf8f3;        /* fond de page, cartes */
+	--color-sand: #f6f2ec;         /* fond de section alterné */
+	--color-line: #e6ded1;         /* filets, bordures */
+	--color-orange: #e85e26;       /* orange de marque : grands titres en italique, puces, décor (contraste ≥ 3:1, texte ≥ 24 px seulement) */
+	--color-orange-strong: #c24a18;/* fonds des boutons et du bandeau, texte blanc (4,9:1) */
+	--color-orange-text: #b8461a;  /* surtitres et petits textes orange sur fond clair (≥ 4,5:1) */
+	--color-terracotta: #9c5a36;   /* prix (≥ 4,5:1 sur crème) */
+	--color-white: #ffffff;
+
+	/* Rôles (utilisés par la base) */
+	--color-bg: var(--color-cream);
+	--color-surface: var(--color-sand);
+	--color-text: var(--color-ink);
+	--color-text-muted: var(--color-muted);
+	--color-primary: var(--color-ink);
+	--color-primary-contrast: var(--color-white);
+	--color-accent: var(--color-orange);
+	--color-dark-bg: var(--color-orange-strong);
+	--color-dark-text: var(--color-white);
+	--color-focus: var(--color-ink);
+	--color-border: var(--color-line);
+
+	/* Typographie */
+	--font-serif: "Newsreader", Georgia, "Times New Roman", serif;
+	--font-sans: "Mulish", system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+	--font-ui: "DM Sans", system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+	--font-heading: var(--font-serif);
+	--text-base: 1.125rem;
+	--leading: 1.7;
+
+	/* Échelle fluide : valeur max = maquette 1440 px */
+	--fs-display-xl: clamp(2.75rem, 1.6rem + 3.6vw, 4.875rem); /* 78 px : hero */
+	--fs-display: clamp(2.125rem, 1.4rem + 2.2vw, 3.5rem);     /* 56 px : titres de section */
+	--fs-quote: clamp(1.5rem, 1.1rem + 1.4vw, 2.5rem);         /* 40 px : citations */
+	--fs-card-title: clamp(1.375rem, 1.2rem + 0.5vw, 1.625rem);/* 26 px */
+	--fs-lead: 1.1875rem;                                      /* 19 px */
+	--fs-eyebrow: 0.75rem;                                     /* 12 px, capitales espacées */
+	--fs-nav: 0.9375rem;                                       /* 15 px */
+	--fs-btn: 0.9375rem;
+
+	--step--1: 0.875rem;
+	--step-0: var(--text-base);
+	--step-1: var(--fs-lead);
+	--step-2: var(--fs-card-title);
+	--step-3: var(--fs-display);
+	--step-4: var(--fs-display-xl);
+
+	/* Espacements */
+	--space-1: 0.25rem;
+	--space-2: 0.5rem;
+	--space-3: 1rem;
+	--space-4: 1.5rem;
+	--space-5: 2rem;
+	--space-6: 4rem;
+	--space-section: clamp(4rem, 2.5rem + 5vw, 8rem);
+
+	/* Grille */
+	--container: 75rem;              /* 1200 px utiles */
+	--gutter: clamp(1.25rem, 5vw, 4.75rem);
+	--radius: 14px;
+	--radius-pill: 999px;
+	--header-height: 4.5rem;
+	--header-height-shrunk: 4rem;
+}
+@media (min-width: 64em) {
+	:root { --header-height: 5.5rem; --header-height-shrunk: 4.5rem; }
+}

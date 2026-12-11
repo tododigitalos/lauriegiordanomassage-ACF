@@ -1,0 +1,18 @@
+<?php /** @var array $fields @var int $index @var string $slug */ ?>
+<section <?php echo todo_acf_section_attrs( $slug, $fields, $index ); ?>>
+	<div class="container split">
+		<div class="split-text__head">
+			<?php if ( ! empty( $fields['eyebrow'] ) ) : ?>
+				<p class="eyebrow"><?php echo esc_html( $fields['eyebrow'] ); ?></p>
+			<?php endif; ?>
+			<?php echo todo_acf_heading( todo_acf_accent( $fields['title'] ?? '' ), 2, 'display split-text__title' ); ?>
+			<?php if ( ! empty( $fields['image'] ) ) : ?>
+				<div class="split-text__media"><?php echo todo_acf_image( $fields['image'], 'portrait', [ 'sizes' => '(min-width: 56em) 35vw, 100vw' ] ); ?></div>
+			<?php endif; ?>
+		</div>
+		<div class="split-text__body">
+			<div class="prose"><?php echo todo_acf_rich( $fields['content'] ?? '' ); ?></div>
+			<?php echo todo_acf_buttons( $fields['buttons'] ?? [] ); ?>
+		</div>
+	</div>
+</section>

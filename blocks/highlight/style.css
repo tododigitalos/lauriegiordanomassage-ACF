@@ -1,0 +1,10 @@
+/* Bloc Texte et encadré */
+.highlight__title { margin-bottom: var(--space-5); }
+.highlight__box { padding: clamp(1.5rem, 3vw, 2rem); background: var(--color-sand); border: 1px solid var(--color-line); border-radius: var(--radius); }
+.block--theme-sand .highlight__box { background: var(--color-cream); }
+.highlight__box-title { margin: 0 0 var(--space-2); font-style: italic; font-size: 1.25rem; font-weight: 400; }
+.highlight__box-text { margin: 0 0 var(--space-3); font-size: 0.9375rem; color: var(--color-muted); }
+.dot-list { list-style: none; margin: 0; padding: 0; }
+.dot-list li { position: relative; padding: 0.875rem 0 0.875rem 1.25rem; border-bottom: 1px solid var(--color-line); font-family: var(--font-ui); font-size: 0.9375rem; line-height: 1.5; color: var(--color-ink); }
+.dot-list li:last-child { border-bottom: 0; }
+.dot-list li::before { content: ""; position: absolute; left: 0; top: 1.4em; width: 6px; height: 6px; border-radius: 50%; background: var(--color-orange); }

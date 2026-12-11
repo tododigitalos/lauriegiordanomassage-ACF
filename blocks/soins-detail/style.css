@@ -1,0 +1,14 @@
+/* Bloc Soins détaillés */
+.soin-detail { display: grid; gap: var(--space-5) clamp(2rem, 6vw, 6rem); padding-block: clamp(2.5rem, 5vw, 4rem); border-top: 1px solid var(--color-line); }
+.soin-detail:first-child { padding-top: 0; border-top: 0; }
+@media (min-width: 56em) {
+	.soin-detail--media { grid-template-columns: 7fr 5fr; align-items: center; }
+	.soin-detail--media:nth-of-type(even) { grid-template-columns: 5fr 7fr; }
+	.soin-detail--media:nth-of-type(even) .soin-detail__media { order: -1; }
+	.soin-detail:not(.soin-detail--media) .soin-detail__body { max-width: 48rem; }
+}
+.soin-detail__title { margin-bottom: var(--space-5); font-size: clamp(2rem, 1.4rem + 1.8vw, 3rem); }
+.soin-detail__title .num { margin-right: 0.3em; font-size: 0.5em; vertical-align: 0.35em; }
+.soin-detail__media img { width: 100%; aspect-ratio: 4 / 5; object-fit: cover; border-radius: var(--radius); }
+.soins-detail__note { margin: var(--space-5) 0 0; padding: var(--space-4) var(--space-5); background: var(--color-sand); border-radius: var(--radius); font-style: italic; color: var(--color-muted); }
+.block--theme-sand .soins-detail__note { background: var(--color-cream); }

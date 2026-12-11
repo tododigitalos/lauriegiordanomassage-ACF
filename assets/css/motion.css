@@ -1,0 +1,26 @@
+/*
+ * Animations d'apparition (assets/js/motion.js, GSAP). Les états de départ ne s'appliquent que sous
+ * html.js-motion : sans JS ou avec « réduire les animations », le contenu est affiché tel quel.
+ * Garder ces sélecteurs alignés avec les RECIPES de motion.js.
+ */
+
+/* Contenu masqué en attendant son apparition (évite un flash avant le chargement du script).
+   Même liste que HIDDEN dans motion.js ; une section « Sans animation » (data-motion="off") n'est jamais masquée. */
+.js-motion main :is(
+	.prose > *, .eyebrow, .hero__note, h1:not(.sr-only), h2:not(.sr-only),
+	.contact__list, .milestones__list, .pricing__list, .dot-list,
+	.soins-cards__grid > *, .steps__list > *, .post-list > *, .actions,
+	.lead, .hero__text, .lead-muted, .contact__text, .contact__note, .contact__map, .cta-banner__lead, .highlight__box, .soins-detail__note, .text-muted
+):not([data-motion="off"] *),
+.js-motion main :is([data-m="fade"], [data-m="up"]):not([data-motion="off"] *) { opacity: 0; }
+
+/* Titres mot à mot : chaque mot monte depuis sous sa ligne */
+.m-w { display: inline-block; overflow: hidden; vertical-align: top; padding: 0.06em 0 0.14em; margin: -0.06em 0 -0.14em; }
+.m-wi { display: inline-block; will-change: transform; }
+
+/* Cartes : zoom doux de l'image au survol */
+@media (hover: hover) and (prefers-reduced-motion: no-preference) {
+	.soin-card__media img { transition: transform 0.9s cubic-bezier(0.22, 1, 0.36, 1); }
+	.soin-card:hover .soin-card__media img,
+	.soin-card:focus-within .soin-card__media img { transform: scale(1.05); }
+}

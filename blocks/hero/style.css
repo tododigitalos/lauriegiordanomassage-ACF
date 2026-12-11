@@ -1,0 +1,12 @@
+/* Bloc Introduction */
+.block--hero { padding-block: clamp(3rem, 6vw, 5.5rem) clamp(4rem, 8vw, 7.5rem); }
+.hero__inner { display: grid; gap: var(--space-6) clamp(2rem, 6vw, 5rem); align-items: center; }
+.hero--media .hero__inner { grid-template-columns: minmax(0, 1fr); }
+@media (min-width: 56em) { .hero--media .hero__inner { grid-template-columns: 1.1fr 1fr; } }
+.hero__title { margin-bottom: var(--space-5); }
+.hero--text .hero__content { max-width: 52rem; }
+.hero__text { max-width: 38rem; }
+.hero__text .text-muted { margin: 0; }
+.hero__actions { margin-top: var(--space-5); }
+.hero__note { margin: clamp(1.5rem, 5vw, 4rem) 0 0; font-size: 0.8125rem; color: var(--color-muted); }
+.hero__media img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; border-radius: var(--radius); }
