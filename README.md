@@ -92,7 +92,7 @@ Fonds de section (champ commun) : Crème, Sable, Orange.
 - **Gutenberg désactivé** partout (`inc/editor.php`), y compris les styles de blocs en front (`inc/performance.php`).
 - **Commentaires désactivés** partout : front, admin, barre d'admin, API REST, pings (`inc/comments.php`).
 - **Duplication de contenu** : lien « Dupliquer » dans les listes et la barre d'admin ; la copie (brouillon) reprend sections ACF, taxonomies et métadonnées (`inc/duplicate.php`).
-- **Carte** : Leaflet auto-hébergé, chargé seulement avec le bloc Coordonnées ; tuiles CARTO (`inc/map.php`).
+- **Carte** : Leaflet auto-hébergé, chargé seulement avec le bloc Coordonnées ; tuiles Esri World Light Gray (sans clé) (`inc/map.php`).
 
 ## Couleurs et contraste
 L'orange de marque `#e85e26` n'atteint que 3,3:1 sur le fond crème et 3,5:1 avec du texte blanc : il est réservé aux grands titres en italique et aux éléments décoratifs. Les boutons et le bandeau utilisent `#c24a18` (texte blanc 4,9:1), les surtitres `#b8461a`, les prix `#9c5a36` (≥ 4,5:1).

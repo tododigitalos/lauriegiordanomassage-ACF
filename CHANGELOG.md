@@ -6,7 +6,7 @@ Format : [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/) · versionnage
 
 ## [0.1.1] — 2026-12-12
 ### Corrigé
-- Carte : fond CARTO Positron (`light_all`) au lieu de Voyager, qui affichait « API KEY REQUIRED ».
+- Carte : fond Esri World Light Gray (sans clé) au lieu de CARTO, dont les fonds affichent désormais « API KEY REQUIRED ».
 
 ## [0.1.0] — 2026-12-11
 ### Ajouté

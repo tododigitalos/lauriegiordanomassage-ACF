@@ -1,7 +1,7 @@
 <?php
 /**
  * Carte du bloc « Coordonnées et carte » : Leaflet 1.9.4 auto-hébergé (assets/vendor/leaflet/),
- * chargé uniquement sur les pages qui contiennent le bloc. Les tuiles viennent de CARTO (fond OpenStreetMap) :
+ * chargé uniquement sur les pages qui contiennent le bloc. Les tuiles viennent d'Esri (World Light Gray, données OpenStreetMap) :
  * seul appel externe de la page, sans cookie.
  */
 
@@ -22,7 +22,7 @@ add_action( 'wp_enqueue_scripts', function () {
 // Connexion anticipée au serveur de tuiles.
 add_filter( 'wp_resource_hints', function ( array $urls, string $relation ) {
 	if ( 'preconnect' === $relation && wp_script_is( 'block-contact', 'enqueued' ) ) {
-		$urls[] = [ 'href' => 'https://a.basemaps.cartocdn.com', 'crossorigin' => 'anonymous' ];
+		$urls[] = [ 'href' => 'https://server.arcgisonline.com', 'crossorigin' => 'anonymous' ];
 	}
 	return $urls;
 }, 10, 2 );
