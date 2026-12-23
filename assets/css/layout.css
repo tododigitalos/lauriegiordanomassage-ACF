@@ -7,8 +7,8 @@
 .eyebrow { margin: 0 0 var(--space-4); font-family: var(--font-sans); font-weight: 600; font-size: 0.75rem; line-height: 1.1; letter-spacing: 2.6px; text-transform: uppercase; color: var(--color-orange-text); }
 .block--theme-accent .eyebrow { color: #f6e7dc; }
 /* Titres de section : taille par défaut du bloc (--title-default), ou champ « Taille du titre » (--title-size) */
-.display { --title-default: 46px; margin: 0; font-family: var(--font-serif); font-weight: 300; font-size: clamp(2rem, 1.3rem + 2vw, var(--title-size, var(--title-default))); line-height: 1.1; letter-spacing: -0.016em; color: var(--color-ink); overflow-wrap: normal; text-wrap: balance; }
-.display-xl { --title-default: 74px; margin: 0; font-family: var(--font-serif); font-weight: 300; font-size: clamp(2.75rem, 1.4rem + 3.8vw, var(--title-size, var(--title-default))); line-height: 1.04; letter-spacing: -0.018em; color: var(--color-ink); overflow-wrap: normal; text-wrap: balance; }
+.display { --title-default: 46px; margin: 0; font-family: var(--font-serif); font-weight: 300; font-size: clamp(2rem, 1.3rem + 2vw, var(--title-size, var(--title-default))); line-height: 1.12; letter-spacing: -0.016em; color: var(--color-ink); overflow-wrap: normal; text-wrap: balance; }
+.display-xl { --title-default: 74px; margin: 0; font-family: var(--font-serif); font-weight: 300; font-size: clamp(2.75rem, 1.4rem + 3.8vw, var(--title-size, var(--title-default))); line-height: 1.05; letter-spacing: -0.018em; color: var(--color-ink); overflow-wrap: normal; text-wrap: balance; }
 .display em, .display-xl em { font-style: italic; color: var(--color-orange); }
 .block--theme-accent .display, .block--theme-accent .display-xl { color: #fbf5ef; }
 .block--theme-accent .display em, .block--theme-accent .display-xl em { color: inherit; }
@@ -87,8 +87,8 @@
 
 /* ---------- Pied de page ---------- */
 .site-footer { background: var(--color-cream); border-top: 1px solid var(--color-line); padding-block: clamp(3rem, 6vw, 4.5rem) 2.5rem; font-family: var(--font-ui); font-size: 0.875rem; line-height: 1.8; letter-spacing: 0.1px; color: #8c857b; }
-.site-footer__links a { color: #7a7a7a; }
-.site-footer__links .current-menu-item > a, .site-footer__links a[aria-current] { color: var(--color-orange); }
+.site-footer .site-footer__links a { color: #7a7a7a; }
+.site-footer .site-footer__links .current-menu-item > a, .site-footer .site-footer__links a[aria-current] { color: var(--color-orange); }
 .site-footer a { color: inherit; text-decoration: none; }
 .site-footer a:hover { color: var(--color-ink); text-decoration: underline; }
 .site-footer__top { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-start; gap: var(--space-5) var(--space-6); }
