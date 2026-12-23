@@ -123,7 +123,9 @@ function todo_acf_section_attrs( string $slug, array $fields, int $index ): stri
 	}
 	$id     = ! empty( $fields['anchor'] ) ? sanitize_title( $fields['anchor'] ) : $slug . '-' . ( $index + 1 );
 	$motion = 'off' === ( $fields['motion'] ?? '' ) ? ' data-motion="off"' : ''; // réglage « Sans animation » (inc/motion.php)
-	return 'id="' . esc_attr( $id ) . '" class="' . esc_attr( implode( ' ', $classes ) ) . '"' . $motion;
+	$size   = (int) ( $fields['title_size'] ?? 0 );
+	$style  = $size >= 24 && $size <= 96 ? ' style="--title-size:' . $size . 'px"' : ''; // taille du titre de section (champ commun)
+	return 'id="' . esc_attr( $id ) . '" class="' . esc_attr( implode( ' ', $classes ) ) . '"' . $motion . $style;
 }
 
 /**

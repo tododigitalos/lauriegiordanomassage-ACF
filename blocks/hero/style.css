@@ -5,10 +5,13 @@
 @media (min-width: 56em) { .hero--media .hero__inner { grid-template-columns: 3fr 2fr; } }
 .hero__title { margin-bottom: var(--space-5); }
 .hero--text .hero__content { max-width: 60rem; }
-.hero__prose { margin-top: var(--space-3); font-size: 1rem; }
+.hero__prose { margin-top: 0; font-size: 1.125rem; line-height: 1.7; }
 .hero__prose ul { margin-block: var(--space-2); }
 .hero__text { max-width: 38rem; }
-.hero__text .text-muted { margin: 0; }
+.hero__text .text-muted { margin: 0; font-size: 1.125rem; line-height: 1.75; letter-spacing: 0.1px; }
+.hero__text .lead + .text-muted { line-height: 1.7; }
 .hero__actions { margin-top: var(--space-5); }
-.hero__note { margin: clamp(1.5rem, 5vw, 4rem) 0 0; font-size: 0.8125rem; color: var(--color-muted); }
+.hero__note { margin: clamp(1.5rem, 5vw, 4rem) 0 0; font-size: 0.8125rem; line-height: 1.8; letter-spacing: 0.1px; color: #8c857b; }
 .hero__media img { width: 100%; aspect-ratio: 448 / 419; object-fit: cover; border-radius: var(--radius); }
+.block--hero .display-xl { --title-default: 74px; }
+.home .block--hero:first-child .display-xl { --title-default: 78px; }

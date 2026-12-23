@@ -1,11 +1,12 @@
 /* Bloc Texte et encadré */
-.highlight__title { margin-bottom: var(--space-5); }
+.highlight__title { --title-default: 44px; margin-bottom: var(--space-5); }
+.highlight__main .prose { line-height: 1.75; }
 .highlight__box { padding: clamp(1.5rem, 3vw, 2rem); background: var(--color-sand); border: 1px solid var(--color-line); border-radius: var(--radius); }
 .block--theme-sand .highlight__box { background: var(--color-cream); }
-.highlight__box-title { margin: 0 0 var(--space-2); font-style: italic; font-size: 1.25rem; font-weight: 400; }
-.highlight__box-text { margin: 0 0 var(--space-3); font-size: 0.9375rem; color: var(--color-muted); }
+.highlight__box-title { margin: 0 0 var(--space-2); font-style: italic; font-size: 1.125rem; font-weight: 400; line-height: 1.1; letter-spacing: 0.1px; }
+.highlight__box-text { margin: 0 0 var(--space-3); font-size: 0.8125rem; line-height: 1.1; letter-spacing: 0.1px; color: #8c857b; }
 .dot-list { list-style: none; margin: 0; padding: 0; }
-.dot-list li { position: relative; padding: 0.875rem 0 0.875rem 1.25rem; border-bottom: 1px solid var(--color-line); font-family: var(--font-ui); font-size: 0.9375rem; line-height: 1.5; color: var(--color-ink); }
+.dot-list li { position: relative; padding: 0.75rem 0 0.75rem 1.25rem; border-bottom: 1px solid var(--color-line); font-family: var(--font-ui); font-size: 0.875rem; line-height: 1.8; letter-spacing: 0.1px; color: var(--color-muted); }
 .dot-list li:last-child { border-bottom: 0; }
 .dot-list li::before { content: ""; position: absolute; left: 0; top: 1.4em; width: 6px; height: 6px; border-radius: 50%; background: var(--color-orange); }
 
@@ -13,6 +14,6 @@
 .value-list { margin: var(--space-2) 0 0; }
 .value-list__row { display: grid; grid-template-columns: 5.5rem 1fr; gap: var(--space-3); align-items: baseline; padding: 0.875rem 0; border-bottom: 1px solid var(--color-line); }
 .value-list__row:last-child { border-bottom: 0; }
-.value-list__row dt { font-family: var(--font-serif); font-style: italic; font-size: 0.9375rem; color: var(--color-orange-text); }
-.value-list__row dd { margin: 0; font-family: var(--font-ui); font-size: 0.9375rem; line-height: 1.5; color: var(--color-ink); }
+.value-list__row dt { font-family: var(--font-serif); font-style: italic; font-size: 0.875rem; line-height: 1.1; color: var(--color-terracotta); }
+.value-list__row dd { margin: 0; font-family: var(--font-sans); font-size: 0.9375rem; line-height: 1.5; letter-spacing: 0.1px; color: var(--color-muted); }
 @media (min-width: 56em) { .highlight__inner { grid-template-columns: 1.35fr 1fr; } }

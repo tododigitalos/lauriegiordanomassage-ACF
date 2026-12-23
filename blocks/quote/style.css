@@ -1,5 +1,5 @@
 /* Bloc Citation */
 .quote__figure { max-width: 64rem; margin: 0 auto; text-align: center; }
 .quote__text { margin: 0; }
-.quote__text p { margin: 0; font-family: var(--font-serif); font-style: italic; font-weight: 300; font-size: var(--fs-quote); line-height: 1.35; color: var(--color-ink); text-wrap: balance; }
+.quote__text p { margin: 0; font-family: var(--font-serif); font-style: italic; font-weight: 300; font-size: clamp(1.5rem, 1rem + 1.6vw, var(--title-size, 38px)); line-height: 1.34; letter-spacing: -0.3px; color: #332d27; text-wrap: balance; }
 .quote__author { margin-top: var(--space-4); font-size: 0.875rem; letter-spacing: 0.15em; text-transform: uppercase; color: var(--color-muted); }

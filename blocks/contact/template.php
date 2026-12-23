@@ -27,7 +27,7 @@ $osm     = sprintf( 'https://www.openstreetmap.org/?mlat=%1$s&mlon=%2$s#map=17/%
 				<?php endif; ?>
 			</dl>
 			<?php if ( ! empty( $fields['note'] ) ) : ?>
-				<p class="contact__note"><?php echo esc_html( $fields['note'] ); ?></p>
+				<p class="contact__note"><?php echo todo_acf_accent( $fields['note'] ); ?></p>
 			<?php endif; ?>
 		</div>
 		<?php if ( $map ) : ?>

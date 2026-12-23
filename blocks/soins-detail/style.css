@@ -6,9 +6,9 @@
 	.soin-detail--image-left .soin-detail__media { order: -1; }
 	.soin-detail:not(.soin-detail--media) .soin-detail__body { max-width: 48rem; }
 }
-.soin-detail__title { margin-bottom: var(--space-5); font-size: clamp(2rem, 1.6rem + 1vw, 2.5rem); }
-.soin-detail__title .num { margin-right: 0.3em; font-size: 0.5em; vertical-align: 0.35em; }
+.soin-detail__title { --title-default: 40px; margin-bottom: var(--space-5); font-weight: 400; line-height: 1.05; letter-spacing: 0.1px; }
+.soin-detail__title .num { margin-right: 0.3em; font-size: 1.0625rem; vertical-align: 0.6em; }
 .soin-detail__media img { width: 100%; max-width: 30rem; aspect-ratio: 11 / 10; object-fit: cover; border-radius: var(--radius); }
-.soins-detail__note { margin: var(--space-5) 0 0; font-size: 0.875rem; color: var(--color-muted); }
+.soins-detail__note { margin: var(--space-5) 0 0; font-size: 0.84375rem; line-height: 1.8; letter-spacing: 0.1px; color: #8c857b; }
 .soin-detail--image-left .soin-detail__media img { margin-right: auto; }
 .soin-detail:not(.soin-detail--image-left) .soin-detail__media img { margin-left: auto; }
