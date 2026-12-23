@@ -9,7 +9,7 @@
 .contact__row a:hover { text-decoration: underline; }
 .contact__note { margin: var(--space-5) 0 0; font-size: 0.9375rem; line-height: 1.6; letter-spacing: 0.1px; color: var(--color-muted); }
 .contact__note em { font-family: var(--font-serif); font-style: italic; color: var(--color-ink); }
-.contact__map-canvas { height: clamp(20rem, 40vw, 34.375rem); border-radius: var(--radius); overflow: hidden; background: var(--color-sand); }
+.contact__map-canvas { height: clamp(20rem, 40vw, 34.375rem); border-radius: 8px; overflow: hidden; background: var(--color-sand); }
 .contact__map-canvas { filter: sepia(22%) saturate(105%) hue-rotate(-8deg) brightness(101%); } /* teinte chaude, identique à la prod */
 .contact__map-link { margin: var(--space-2) 0 0; font-size: 0.875rem; }
 .contact__map-link a { color: var(--color-muted); }

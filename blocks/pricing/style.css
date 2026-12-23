@@ -2,9 +2,9 @@
 .pricing__title { margin-bottom: 3.375rem; }
 @media (min-width: 56em) { .pricing__inner { grid-template-columns: minmax(0, 508px) minmax(0, 1fr); column-gap: 3.125rem; } }
 .block--pricing .text-muted { font-size: 1rem; line-height: 1.7; letter-spacing: 0.1px; color: #8c857b; }
-.pricing__list { margin: 0; padding: 0 clamp(1.25rem, 3vw, 2.1875rem); background: var(--color-sand); border: 1px solid var(--color-line); border-radius: var(--radius); }
+.pricing__list { margin: 0; padding: 0; background: var(--color-sand); border: 1px solid var(--color-line); border-radius: 16px; overflow: hidden; }
 .block--theme-sand .pricing__list { background: var(--color-cream); }
-.pricing__row { display: flex; justify-content: space-between; align-items: baseline; gap: var(--space-4); padding: 1.9375rem 0; border-bottom: 1px solid var(--color-line); }
+.pricing__row { display: flex; justify-content: space-between; align-items: baseline; gap: var(--space-4); padding: 1.625rem clamp(1.25rem, 3vw, 2.125rem); border-bottom: 1px solid var(--color-line); }
 .pricing__row:last-child { border-bottom: 0; }
 .pricing__row dt { font-family: var(--font-serif); font-size: 1.375rem; line-height: 1.1; letter-spacing: 0.1px; color: var(--color-ink); }
 .pricing__row dd { margin: 0; font-family: var(--font-serif); font-size: 1.875rem; line-height: 1.1; letter-spacing: 0.1px; color: var(--color-terracotta); }
