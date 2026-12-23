@@ -3,7 +3,6 @@
 $c       = todo_acf_contact();
 $map     = ! empty( $fields['show_map'] ) && $c['lat'] && $c['lng'];
 $address = trim( $c['street'] . ', ' . $c['city'], ', ' );
-$osm     = sprintf( 'https://www.openstreetmap.org/?mlat=%1$s&mlon=%2$s#map=17/%1$s/%2$s', rawurlencode( (string) $c['lat'] ), rawurlencode( (string) $c['lng'] ) );
 ?>
 <section <?php echo todo_acf_section_attrs( $slug, $fields, $index ); ?>>
 	<div class="container split split--even contact__inner">
@@ -33,7 +32,6 @@ $osm     = sprintf( 'https://www.openstreetmap.org/?mlat=%1$s&mlon=%2$s#map=17/%
 		<?php if ( $map ) : ?>
 			<div class="contact__map">
 				<div class="contact__map-canvas" data-map data-lat="<?php echo esc_attr( (string) $c['lat'] ); ?>" data-lng="<?php echo esc_attr( (string) $c['lng'] ); ?>" data-label="<?php echo esc_attr( $address ); ?>" aria-hidden="true"></div>
-				<p class="contact__map-link"><a href="<?php echo esc_url( $osm ); ?>" target="_blank" rel="noopener"><?php esc_html_e( 'Voir l’adresse sur OpenStreetMap', 'todo-acf' ); ?><span class="sr-only"> <?php esc_html_e( '(nouvelle fenêtre)', 'todo-acf' ); ?></span></a></p>
 			</div>
 		<?php endif; ?>
 	</div>
