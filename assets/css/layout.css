@@ -26,18 +26,19 @@
 /* Section en deux colonnes : titre à gauche, contenu à droite */
 .split { display: grid; gap: var(--space-5) var(--gap-col); }
 @media (min-width: 56em) { .split { grid-template-columns: 452fr 659fr; align-items: start; } .split--even { grid-template-columns: 1fr 1fr; } }
-.section-head { margin-bottom: clamp(2rem, 1rem + 2.5vw, 3.375rem); }
+.section-head { margin-bottom: clamp(2rem, 0.5rem + 3.5vw, 3.625rem); }
+.block--soins-cards, .block--steps { padding-top: calc(var(--space-section) + 10px); }
 .section-head--center { margin-inline: auto; text-align: center; }
 
 /* ---------- Boutons (pilule + flèche) ---------- */
-.btn { display: inline-flex; align-items: center; justify-content: center; gap: 0.75rem; min-height: 46px; padding: 1.25rem 1.125rem; border: 1px solid transparent; border-radius: var(--radius-pill); font-family: var(--font-ui); font-weight: 600; font-size: 0.875rem; line-height: 1.1; letter-spacing: 0.1px; text-decoration: none; transition: background-color 0.2s, color 0.2s, border-color 0.2s; }
+.btn { display: inline-flex; align-items: center; justify-content: center; gap: 0.75rem; min-height: 46px; padding: 1.25rem 1.4375rem; border: 1px solid transparent; border-radius: var(--radius-pill); font-family: var(--font-ui); font-weight: 600; font-size: 0.875rem; line-height: 1.1; letter-spacing: 0.1px; text-decoration: none; transition: background-color 0.2s, color 0.2s, border-color 0.2s; }
 .btn__icon { flex: none; width: 15px; height: 12px; transition: transform 0.2s; }
 .btn:hover .btn__icon, .link-arrow:hover .btn__icon { transform: translateX(4px); }
 .btn.btn--accent { background: var(--color-orange-strong); color: #f6f2ec; }
 .btn.btn--accent:hover { background: var(--color-ink); }
-.btn.btn--light { padding: 0.95rem 1.4375rem; background: var(--color-cream); color: #2b2621; letter-spacing: 0.8px; }
+.btn.btn--light { padding: 0.8875rem 1.28rem; border: 0; background: var(--color-cream); color: #2b2621; letter-spacing: 0.8px; }
 .btn.btn--light:hover { background: var(--color-ink); color: var(--color-white); }
-.btn.btn--outline { padding: 0.95rem 1.875rem; background: transparent; color: #2b2621; border-color: #2b2621; letter-spacing: 0.8px; }
+.btn.btn--outline { padding: 0.95rem 1.34rem; background: transparent; color: #2b2621; border-color: #2b2621; letter-spacing: 0.8px; }
 .btn.btn--outline:hover { background: var(--color-ink); color: var(--color-white); }
 .is-dark .btn.btn--outline, .block--theme-accent .btn.btn--outline { color: var(--color-white); border-color: var(--color-white); }
 .is-dark .btn.btn--outline:hover, .block--theme-accent .btn.btn--outline:hover { background: var(--color-white); color: var(--color-ink); }
@@ -48,7 +49,7 @@
 .link-arrow:hover { text-decoration-thickness: 2px; }
 
 /* Téléphone à côté d'un bouton : puce orange + numéro */
-.tel-link { display: inline-flex; align-items: center; gap: 0.75rem; min-height: 57px; padding-inline: 0.25rem; font-family: var(--font-ui); font-weight: 600; font-size: 0.875rem; line-height: 1.1; color: #2b2621; text-decoration: none; }
+.tel-link { display: inline-flex; align-items: center; gap: 0.75rem; min-height: 57px; padding-inline: 1.375rem; font-family: var(--font-ui); font-weight: 600; font-size: 0.875rem; line-height: 1.1; color: #2b2621; text-decoration: none; }
 .tel-link::before { content: ""; width: 7px; height: 7px; border-radius: 50%; background: var(--color-orange); }
 .tel-link:hover { text-decoration: underline; }
 

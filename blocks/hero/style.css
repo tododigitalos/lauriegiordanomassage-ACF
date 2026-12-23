@@ -15,7 +15,7 @@
 .hero__text .text-muted { margin: 0; font-size: 1.125rem; line-height: 1.75; letter-spacing: 0.1px; }
 .hero__text .lead + .text-muted { line-height: 1.7; }
 .hero__actions { margin-top: 2.1875rem; }
-.hero__note { margin: clamp(1.5rem, 1rem + 2.5vw, 4rem) 0 0; font-size: 0.8125rem; line-height: 1.8; letter-spacing: 0.1px; color: #8c857b; }
+.hero__note { margin: clamp(1.5rem, 4.4vw, 4rem) 0 0; font-size: 0.8125rem; line-height: 1.8; letter-spacing: 0.1px; color: #8c857b; }
 .hero__media img { width: 100%; height: auto; aspect-ratio: var(--hero-img-ratio, 448 / 419); object-fit: cover; border-radius: var(--radius); }
 .home .block--hero:first-child .hero__media img { --hero-img-ratio: 471 / 419; }
 @media (min-width: 56em) { .hero__media img { height: 419px; aspect-ratio: auto; } }

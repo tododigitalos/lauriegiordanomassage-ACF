@@ -1,9 +1,9 @@
 /* Bloc Bandeau d'appel */
-.block--cta-banner { position: relative; overflow: clip; padding-block: clamp(3.5rem, 2rem + 4vw, 6.875rem) clamp(3.5rem, 2rem + 4vw, 7.75rem); }
+.block--cta-banner { position: relative; overflow: clip; padding-block: clamp(3.5rem, 2rem + 6.5vw, 6.875rem) clamp(3.5rem, 2rem + 7.4vw, 7.75rem); }
 .cta-banner__inner { position: relative; z-index: 1; display: grid; gap: var(--space-5) var(--space-6); align-items: center; }
 @media (min-width: 56em) { .cta-banner__inner { grid-template-columns: minmax(0, 672px) auto; column-gap: 3.125rem; justify-content: start; } }
 .cta-banner__title { --title-default: 50px; margin-bottom: 3.5rem; letter-spacing: -1px; line-height: 1.06; }
-.cta-banner__lead { margin: 0; max-width: 36rem; font-size: 1.0625rem; line-height: 1.7; letter-spacing: 0.1px; color: #f4e4d8; }
+.cta-banner__lead { margin: 0; font-size: 1.0625rem; line-height: 1.7; letter-spacing: 0.1px; color: #f4e4d8; }
 .cta-banner__actions { margin-top: 0; }
 .cta-banner__decor { position: absolute; right: -2rem; bottom: -1rem; width: clamp(10rem, 22vw, 20rem); pointer-events: none; }
 .cta-banner__decor img { width: 100%; height: auto; }
