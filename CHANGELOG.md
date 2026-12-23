@@ -5,6 +5,9 @@ Format : [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/) · versionnage
 ## [Non publié]
 
 ## [0.4.1] — 2026-12-23
+### Ajouté
+- Workflow GitHub Actions « Déploiement production », lancé à la main (confirmation « PROD »), avec ses propres secrets (environnement `production`).
+
 ### Modifié
 - Animations : les éléments apparaissent plus tôt au défilement (dès 95 % de la hauteur de l'écran au lieu de 80 %), presque sans pause (50 ms au lieu de 200 ms, 80 ms entre éléments au lieu de 120 ms) et à vitesse normale (au lieu de 0,7×).
 

@@ -1,0 +1,77 @@
+name: Déploiement production
+
+# Déploie le thème sur la production (lauriegiordanomassage.com), uniquement à la demande
+# depuis l'onglet Actions (« Run workflow »), après validation sur le staging.
+# Secrets à définir dans l'environnement GitHub « production » : SSH_PRIVATE_KEY, SSH_HOST,
+# SSH_PORT, SSH_USER, DEPLOY_PATH (…/wp-content/themes/lauriegiordanomassage-acf).
+on:
+  workflow_dispatch:
+    inputs:
+      confirm:
+        description: "Taper PROD pour confirmer le déploiement sur lauriegiordanomassage.com"
+        required: true
+
+concurrency:
+  group: deploy-production
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    environment: production
+    if: ${{ inputs.confirm == 'PROD' }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Vérifier les secrets
+        env:
+          SSH_PRIVATE_KEY: ${{ secrets.SSH_PRIVATE_KEY }}
+          SSH_HOST: ${{ secrets.SSH_HOST }}
+          SSH_USER: ${{ secrets.SSH_USER }}
+          DEPLOY_PATH: ${{ secrets.DEPLOY_PATH }}
+        run: |
+          missing=0
+          for v in SSH_PRIVATE_KEY SSH_HOST SSH_USER DEPLOY_PATH; do
+            if [ -z "${!v}" ]; then echo "::error::Secret manquant : $v"; missing=1; fi
+          done
+          exit $missing
+
+      - name: Préparer la clé SSH
+        env:
+          SSH_PRIVATE_KEY: ${{ secrets.SSH_PRIVATE_KEY }}
+          SSH_HOST: ${{ secrets.SSH_HOST }}
+          SSH_PORT: ${{ secrets.SSH_PORT }}
+        run: |
+          install -m 700 -d ~/.ssh
+          printf '%s\n' "$SSH_PRIVATE_KEY" > ~/.ssh/id_deploy
+          chmod 600 ~/.ssh/id_deploy
+          for i in 1 2 3 4 5; do ssh-keyscan -T 15 -p "${SSH_PORT:-22}" -H "$SSH_HOST" >> ~/.ssh/known_hosts && break; echo "ssh-keyscan : nouvel essai ($i)"; sleep 10; done
+          test -s ~/.ssh/known_hosts
+
+      - name: Vérifier le dossier distant
+        env:
+          SSH_HOST: ${{ secrets.SSH_HOST }}
+          SSH_PORT: ${{ secrets.SSH_PORT }}
+          SSH_USER: ${{ secrets.SSH_USER }}
+          DEPLOY_PATH: ${{ secrets.DEPLOY_PATH }}
+        run: |
+          # Garde-fou : rsync --delete ne doit viser que le dossier du thème.
+          case "${DEPLOY_PATH%/}" in
+            */wp-content/themes/lauriegiordanomassage-acf) ;;
+            *) echo "::error::DEPLOY_PATH doit se terminer par /wp-content/themes/lauriegiordanomassage-acf"; exit 1 ;;
+          esac
+          ssh -i ~/.ssh/id_deploy -p "${SSH_PORT:-22}" "$SSH_USER@$SSH_HOST" \
+            "mkdir -p '${DEPLOY_PATH%/}' && (grep -m1 -i '^Version' '${DEPLOY_PATH%/}/style.css' || echo 'Pas de thème en place')"
+
+      - name: Envoyer le thème (rsync)
+        env:
+          SSH_HOST: ${{ secrets.SSH_HOST }}
+          SSH_PORT: ${{ secrets.SSH_PORT }}
+          SSH_USER: ${{ secrets.SSH_USER }}
+          DEPLOY_PATH: ${{ secrets.DEPLOY_PATH }}
+        run: |
+          rsync -az --delete \
+            --exclude '.git/' --exclude '.github/' --exclude '.gitignore' \
+            --exclude '.DS_Store' --exclude '*.zip' \
+            -e "ssh -i ~/.ssh/id_deploy -p ${SSH_PORT:-22}" \
+            ./ "$SSH_USER@$SSH_HOST:${DEPLOY_PATH%/}/"
