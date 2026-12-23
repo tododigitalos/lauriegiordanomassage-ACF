@@ -15,7 +15,7 @@ $cards = array_values( array_filter( (array) ( $fields['cards'] ?? [] ), fn( $c 
 				<?php foreach ( $cards as $i => $card ) : ?>
 					<li class="soin-card">
 						<?php if ( ! empty( $card['image'] ) ) : ?>
-							<div class="soin-card__media"><?php echo todo_acf_image( $card['image'], 'card', [ 'sizes' => '(min-width: 56em) 45vw, 100vw' ], true ); ?></div>
+							<div class="soin-card__media"><?php echo todo_acf_image( $card['image'], 'large', [ 'sizes' => '(min-width: 75em) 567px, (min-width: 48em) 48vw, 100vw' ] ); ?></div>
 						<?php endif; ?>
 						<div class="soin-card__body">
 							<h3 class="soin-card__title"><span class="num"><?php echo esc_html( sprintf( '%02d', $i + 1 ) ); ?></span> <?php echo esc_html( $card['title'] ); ?></h3>

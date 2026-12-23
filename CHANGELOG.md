@@ -4,6 +4,20 @@ Format : [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/) · versionnage
 
 ## [Non publié]
 
+## [0.3.0] — 2026-12-23
+### Ajouté
+- SEO : données structurées HealthAndBeautyBusiness (adresse, position, téléphone, e-mail, tarifs) à partir des Réglages du site ; méta `theme-color`.
+- Sécurité : en-têtes HSTS (HTTPS), Cross-Origin-Opener-Policy et Content-Security-Policy (frame-ancestors, object-src, base-uri, form-action) ; Permissions-Policy étendue.
+
+### Modifié
+- Performances : image principale et logo exclus du lazy-load de LiteSpeed (chargement immédiat, `fetchpriority="high"`) ; scripts du thème exclus du retard JS de LiteSpeed (animations prêtes dès l'affichage) ; police Newsreader italique préchargée ; images servies aux formats natifs avec des `sizes` exacts.
+- Cartes soins : les images reprennent leur texte alternatif de la médiathèque.
+
+### Retiré
+- Schéma Article et auteur sur les pages (le nom de l'auteur était l'identifiant de connexion de l'administrateur).
+- En-têtes `X-Powered-By` et `Link: shortlink`, route oEmbed de l'API REST (nom de l'auteur), flux RSS (pas de blog : /feed/ redirige vers l'accueil).
+- Formats d'image propres au thème (hero, card, portrait), non utilisés par les médias existants.
+
 ## [0.2.0] — 2026-12-23
 ### Corrigé
 - Déploiement : `ssh-keyscan` réessaie jusqu'à 5 fois (échecs ponctuels de connexion au serveur).

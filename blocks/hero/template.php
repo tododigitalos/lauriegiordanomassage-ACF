@@ -41,7 +41,7 @@ foreach ( (array) ( $fields['buttons'] ?? [] ) as $row ) {
 		</div>
 		<?php if ( $image ) : ?>
 			<div class="hero__media"<?php echo ! empty( $fields['image_height'] ) ? ' style="--hero-img-h:' . (int) $fields['image_height'] . 'px"' : ''; ?>>
-				<?php echo todo_acf_image( $fields['image'], 'hero', [ 'loading' => 0 === $index ? 'eager' : 'lazy', 'fetchpriority' => 0 === $index ? 'high' : 'auto', 'sizes' => '(min-width: 56em) 45vw, 100vw' ] ); ?>
+				<?php echo todo_acf_image( $fields['image'], 'large', [ 'loading' => 0 === $index ? 'eager' : 'lazy', 'fetchpriority' => 0 === $index ? 'high' : 'auto', 'sizes' => '(min-width: 75em) 471px, (min-width: 56em) 40vw, 100vw' ] ); ?>
 			</div>
 		<?php endif; ?>
 	</div>

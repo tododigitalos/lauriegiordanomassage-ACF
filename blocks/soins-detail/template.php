@@ -14,7 +14,7 @@ $side  = in_array( $fields['image_position'] ?? '', [ 'left', 'right' ], true ) 
 					<div class="prose"><?php echo todo_acf_rich( $item['content'] ?? '' ); ?></div>
 				</div>
 				<?php if ( ! empty( $item['image'] ) ) : ?>
-					<div class="soin-detail__media"><?php echo todo_acf_image( $item['image'], 'portrait', [ 'sizes' => '(min-width: 56em) 40vw, 100vw' ] ); ?></div>
+					<div class="soin-detail__media"><?php echo todo_acf_image( $item['image'], 'large', [ 'sizes' => '(min-width: 75em) 471px, (min-width: 56em) 40vw, 100vw' ] ); ?></div>
 				<?php endif; ?>
 			</article>
 		<?php endforeach; ?>

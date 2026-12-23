@@ -54,10 +54,29 @@ remove_action( 'template_redirect', 'rest_output_link_header', 11 );
 
 // En-têtes de sécurité minimaux (idéalement aussi posés au niveau serveur).
 add_action( 'send_headers', function () {
+	header_remove( 'X-Powered-By' ); // ne pas divulguer la version de PHP
 	header( 'X-Content-Type-Options: nosniff' );
 	header( 'X-Frame-Options: SAMEORIGIN' );
 	header( 'Referrer-Policy: strict-origin-when-cross-origin' );
-	header( 'Permissions-Policy: camera=(), microphone=(), geolocation=()' );
+	header( 'Permissions-Policy: camera=(), microphone=(), geolocation=(), payment=(), usb=()' );
+	header( 'Cross-Origin-Opener-Policy: same-origin' );
+	// CSP sans risque pour les scripts des extensions : interdit l'intégration du site ailleurs, les <object>,
+	// le détournement de <base> et l'envoi de formulaires vers un autre domaine.
+	header( "Content-Security-Policy: frame-ancestors 'self'; object-src 'none'; base-uri 'self'; form-action 'self'" );
+	if ( is_ssl() ) {
+		header( 'Strict-Transport-Security: max-age=31536000' ); // HTTPS imposé pendant un an
+	}
+} );
+remove_action( 'template_redirect', 'wp_shortlink_header', 11 );
+
+// oEmbed : la route REST divulgue le nom de l'auteur des pages.
+add_filter( 'rest_endpoints', function ( array $endpoints ) {
+	foreach ( array_keys( $endpoints ) as $route ) {
+		if ( str_starts_with( $route, '/oembed/' ) ) {
+			unset( $endpoints[ $route ] );
+		}
+	}
+	return $endpoints;
 } );
 
 // Uploads : pas de SVG non assainis par défaut (à activer au cas par cas via un plugin dédié).

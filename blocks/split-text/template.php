@@ -10,7 +10,7 @@ $stacked = 'stacked' === ( $fields['layout'] ?? 'split' );
 			<?php endif; ?>
 			<?php echo todo_acf_heading( todo_acf_accent( $fields['title'] ?? '' ), 2, 'display split-text__title' ); ?>
 			<?php if ( ! empty( $fields['image'] ) ) : ?>
-				<div class="split-text__media"><?php echo todo_acf_image( $fields['image'], 'portrait', [ 'sizes' => '(min-width: 56em) 35vw, 100vw' ] ); ?></div>
+				<div class="split-text__media"><?php echo todo_acf_image( $fields['image'], 'large', [ 'sizes' => '(min-width: 75em) 452px, (min-width: 56em) 38vw, 100vw' ] ); ?></div>
 			<?php endif; ?>
 		</div>
 		<div class="split-text__body">

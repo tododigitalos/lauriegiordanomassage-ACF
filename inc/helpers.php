@@ -18,6 +18,12 @@ function todo_acf_image( $image_id, string $size = 'large', array $attr = [], bo
 	if ( $decorative ) {
 		$attr['alt'] = '';
 	}
+	if ( 'eager' === ( $attr['loading'] ?? '' ) ) {
+		// Image au-dessus de la ligne de flottaison (LCP) : exclue du lazy-load de LiteSpeed, qui sinon la charge en différé.
+		$attr['data-no-lazy'] = '1';
+		$attr['class']        = trim( ( $attr['class'] ?? '' ) . ' skip-lazy' );
+		$attr['decoding']     = 'sync';
+	}
 	return wp_get_attachment_image( $image_id, $size, false, $attr );
 }
 
@@ -74,7 +80,7 @@ function todo_acf_logo( string $context = 'header' ): void {
 	$label   = sprintf( /* translators: nom du site */ __( '%s — accueil', 'todo-acf' ), $name );
 	$class   = 'site-logo site-logo--' . sanitize_html_class( $context );
 	if ( has_custom_logo() ) {
-		$eager = 'header' === $context ? [ 'loading' => 'eager', 'fetchpriority' => 'high' ] : [ 'loading' => 'lazy' ];
+		$eager = 'header' === $context ? [ 'loading' => 'eager', 'data-no-lazy' => '1', 'class' => 'site-logo__img skip-lazy' ] : [ 'loading' => 'lazy' ];
 		$img   = wp_get_attachment_image( get_theme_mod( 'custom_logo' ), 'full', false, array_merge( [ 'alt' => $label, 'class' => 'site-logo__img' ], $eager ) );
 		echo '<a class="' . esc_attr( $class ) . '" href="' . $home . '" rel="home">' . $img . '</a>';
 		return;

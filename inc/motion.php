@@ -16,7 +16,7 @@ add_action( 'wp_head', function () {
 	if ( is_admin() ) {
 		return;
 	}
-	echo "<script>(function(h){if(!window.matchMedia||matchMedia('(prefers-reduced-motion: reduce)').matches)return;h.classList.add('js-motion');setTimeout(function(){if(!window.TodoMotion)h.classList.remove('js-motion')},3000)})(document.documentElement);</script>\n";
+	echo "<script data-no-optimize=\"1\" data-no-defer=\"1\">(function(h){if(!window.matchMedia||matchMedia('(prefers-reduced-motion: reduce)').matches)return;h.classList.add('js-motion');setTimeout(function(){if(!window.TodoMotion)h.classList.remove('js-motion')},3000)})(document.documentElement);</script>\n";
 }, 1 );
 
 add_action( 'wp_enqueue_scripts', function () {

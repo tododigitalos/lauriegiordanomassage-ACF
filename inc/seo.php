@@ -43,3 +43,58 @@ add_action( 'wp_head', function () {
 	];
 	echo '<script type="application/ld+json">' . wp_json_encode( $schema, JSON_UNESCAPED_SLASHES | JSON_UNESCAPED_UNICODE ) . '</script>' . "\n";
 }, 5 );
+
+/**
+ * Rank Math : données structurées adaptées à un cabinet de massage.
+ * - les pages ne sont pas des articles : pas de schéma Article ni d'auteur (il divulguait l'identifiant
+ *   de connexion de l'administrateur) ;
+ * - l'entité du site devient un HealthAndBeautyBusiness avec adresse, position, téléphone et tarifs,
+ *   à partir des Réglages du site.
+ */
+add_filter( 'rank_math/json_ld', function ( $data ) {
+	if ( ! is_array( $data ) ) {
+		return $data;
+	}
+	foreach ( $data as $key => $entity ) {
+		$type = (array) ( $entity['@type'] ?? [] );
+		if ( in_array( 'Article', $type, true ) || in_array( 'BlogPosting', $type, true ) ) {
+			unset( $data[ $key ] );
+			continue;
+		}
+		// Personne auteur ajoutée par Rank Math (ne pas toucher à l'entité Personne/Organisation du site).
+		if ( in_array( 'Person', $type, true ) && ! in_array( 'Organization', $type, true ) ) {
+			unset( $data[ $key ] );
+		}
+	}
+	$c    = todo_acf_contact();
+	$name = (string) todo_acf_option( 'logo_name', 'Laurie Giordano' );
+	$biz  = [
+		'@type'       => 'HealthAndBeautyBusiness',
+		'@id'         => home_url( '/#business' ),
+		'name'        => $name,
+		'description' => (string) todo_acf_option( 'logo_tagline', 'Praticienne en massage bien-être' ) . ' à Nantes',
+		'url'         => home_url( '/' ),
+		'telephone'   => $c['phone'] ? '+33' . substr( preg_replace( '/\D/', '', $c['phone'] ), 1 ) : null,
+		'email'       => $c['email'] ?: null,
+		'priceRange'  => '70 € – 100 €',
+		'address'     => [
+			'@type'           => 'PostalAddress',
+			'streetAddress'   => $c['street'],
+			'postalCode'      => trim( (string) preg_replace( '/\D.*$/', '', $c['city'] ) ),
+			'addressLocality' => trim( (string) preg_replace( '/^\d+\s*/', '', $c['city'] ) ),
+			'addressCountry'  => 'FR',
+		],
+		'geo'         => [ '@type' => 'GeoCoordinates', 'latitude' => $c['lat'], 'longitude' => $c['lng'] ],
+		'areaServed'  => 'Nantes',
+	];
+	if ( has_custom_logo() ) {
+		$biz['logo'] = wp_get_attachment_image_url( (int) get_theme_mod( 'custom_logo' ), 'full' );
+	}
+	$data['todo_business'] = array_filter( $biz );
+	return $data;
+}, 99 );
+
+// Couleur de l'interface du navigateur mobile (barre d'adresse) : fond du header.
+add_action( 'wp_head', function () {
+	echo '<meta name="theme-color" content="#f6f4ee">' . "\n";
+}, 3 );

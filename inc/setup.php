@@ -22,9 +22,8 @@ add_action( 'after_setup_theme', function () {
 	] );
 
 	// Tailles à ajuster par projet selon la maquette.
-	add_image_size( 'hero', 1200, 900, true );      // visuel du hero, 4:3
-	add_image_size( 'card', 1080, 720, true );      // cartes soins, 3:2
-	add_image_size( 'portrait', 900, 1125, true );  // portraits et images de section, 4:5
+	// Pas de format d'image propre au thème : les blocs utilisent les formats natifs (large, medium_large…)
+	// et un srcset, ce qui évite de générer des fichiers inutiles à chaque envoi.
 } );
 
 /**
@@ -70,7 +69,7 @@ add_filter( 'nav_menu_item_id', '__return_empty_string' );
  * Préchargement des polices auto-hébergées utilisées au-dessus de la ligne de flottaison.
  */
 add_action( 'wp_head', function () {
-	foreach ( [ 'newsreader-latin-300-normal', 'mulish-latin-400-normal' ] as $font ) {
+	foreach ( [ 'newsreader-latin-300-normal', 'newsreader-latin-300-italic', 'mulish-latin-400-normal' ] as $font ) {
 		printf( '<link rel="preload" href="%s" as="font" type="font/woff2" crossorigin>' . "\n", esc_url( TODO_ACF_URI . '/assets/fonts/' . $font . '.woff2' ) );
 	}
 }, 2 );

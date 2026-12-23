@@ -59,3 +59,21 @@ add_filter( 'big_image_size_threshold', function ( $threshold, $size ) {
 if ( ! defined( 'WP_POST_REVISIONS' ) ) {
 	define( 'WP_POST_REVISIONS', 10 );
 }
+
+// LiteSpeed Cache : les scripts du thème restent en « defer » natif, sans le retard jusqu'à la première interaction
+// (sinon les animations démarrent au premier défilement et le contenu clignote). Idem pour le script d'en-tête.
+add_filter( 'script_loader_tag', function ( string $tag, string $handle ): string {
+	if ( str_starts_with( $handle, 'todo-acf' ) || str_starts_with( $handle, 'block-' ) || 'leaflet' === $handle ) {
+		$tag = str_replace( '<script ', '<script data-no-optimize="1" data-no-defer="1" ', $tag );
+	}
+	return $tag;
+}, 10, 2 );
+
+// Pas de blog : flux RSS inutiles (liens retirés, URL /feed/ redirigées vers l'accueil).
+remove_action( 'wp_head', 'feed_links', 2 );
+add_action( 'template_redirect', function () {
+	if ( is_feed() ) {
+		wp_safe_redirect( home_url( '/' ), 301 );
+		exit;
+	}
+}, 1 );

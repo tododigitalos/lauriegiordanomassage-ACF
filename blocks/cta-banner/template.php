@@ -16,6 +16,6 @@ $fields['theme'] = 'accent'; // toujours sur fond orange
 		<?php echo todo_acf_buttons( $fields['buttons'] ?? [], 'actions cta-banner__actions' ); ?>
 	</div>
 	<?php if ( ! empty( $fields['decor'] ) ) : ?>
-		<div class="cta-banner__decor"><?php echo todo_acf_image( $fields['decor'], 'medium_large', [ 'sizes' => '20rem' ], true ); ?></div>
+		<div class="cta-banner__decor"><?php echo todo_acf_image( $fields['decor'], 'medium_large', [ 'sizes' => '(min-width: 56em) 320px, 160px' ], true ); ?></div>
 	<?php endif; ?>
 </section>
