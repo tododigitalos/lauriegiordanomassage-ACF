@@ -5,7 +5,7 @@ $values = (bool) array_filter( $items, fn( $r ) => '' !== trim( (string) ( $r['v
 $box   = $items || ! empty( $fields['box_title'] );
 ?>
 <section <?php echo todo_acf_section_attrs( $slug, $fields, $index ); ?>>
-	<div class="container split split--even highlight__inner">
+	<div class="container split split--even highlight__inner"<?php echo ! empty( $fields['box_width'] ) ? ' style="--box-w:' . (int) $fields['box_width'] . 'px"' : ''; ?>>
 		<div class="highlight__main">
 			<?php if ( ! empty( $fields['eyebrow'] ) ) : ?>
 				<p class="eyebrow"><?php echo esc_html( $fields['eyebrow'] ); ?></p>

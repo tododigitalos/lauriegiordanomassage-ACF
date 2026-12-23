@@ -3,7 +3,7 @@
 $fields['theme'] = 'accent'; // toujours sur fond orange
 ?>
 <section <?php echo todo_acf_section_attrs( $slug, $fields, $index ); ?>>
-	<div class="container cta-banner__inner">
+	<div class="container cta-banner__inner<?php echo 'large' === ( $fields['button_size'] ?? '' ) ? ' cta-banner--btn-large' : ''; ?><?php echo 'top' === ( $fields['button_align'] ?? '' ) ? ' cta-banner--btn-top' : ''; ?>">
 		<div class="cta-banner__text">
 			<?php if ( ! empty( $fields['eyebrow'] ) ) : ?>
 				<p class="eyebrow"><?php echo esc_html( $fields['eyebrow'] ); ?></p>

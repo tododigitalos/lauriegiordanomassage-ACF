@@ -17,6 +17,7 @@ return [
 		todo_acf_buttons_field( 2, 'accent' ),
 		[ 'name' => 'show_phone', 'label' => __( 'Afficher le téléphone à côté des boutons', 'todo-acf' ), 'type' => 'true_false', 'ui' => 1, 'instructions' => __( 'Numéro des Réglages du site.', 'todo-acf' ), 'wrapper' => [ 'width' => '50' ] ],
 		[ 'name' => 'note', 'label' => __( 'Mention sous les boutons', 'todo-acf' ), 'type' => 'text', 'instructions' => __( 'Ex. Sur rendez-vous uniquement · par téléphone ou par email', 'todo-acf' ), 'wrapper' => [ 'width' => '50' ] ],
+		[ 'name' => 'image_height', 'label' => __( 'Hauteur de l’image (px, grand écran)', 'todo-acf' ), 'type' => 'number', 'min' => 200, 'max' => 900, 'placeholder' => '419', 'wrapper' => [ 'width' => '30' ] ],
 		[ 'name' => 'image', 'label' => __( 'Image (optionnelle)', 'todo-acf' ), 'type' => 'image', 'instructions' => __( 'Format proche du carré (9:8), 1200 × 1070 px conseillé. Texte alternatif à renseigner dans la médiathèque, ou laisser vide si l’image est décorative.', 'todo-acf' ) ],
 	],
 ];

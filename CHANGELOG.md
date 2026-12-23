@@ -7,6 +7,7 @@ Format : [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/) · versionnage
 ## [0.2.0] — 2026-12-23
 ### Ajouté
 - Champ commun « Taille du titre (px) » sur toutes les sections.
+- Introduction : hauteur de l'image ; Texte et encadré : largeur de l'encadré ; Bandeau d'appel : taille et alignement du bouton (réglages par page, comme la prod).
 - Coordonnées et carte : mots en italique (*…*) dans la mention.
 - Introduction : champ « Texte enrichi » (paragraphes et listes sous le texte).
 - Texte en deux colonnes : mise en page « Une colonne ».

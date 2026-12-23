@@ -8,3 +8,6 @@
 .cta-banner__decor { position: absolute; right: -2rem; bottom: -1rem; width: clamp(10rem, 22vw, 20rem); pointer-events: none; }
 .cta-banner__decor img { width: 100%; height: auto; }
 @media (max-width: 55.99em) { .cta-banner__decor { opacity: 0.5; } }
+.cta-banner--btn-top { align-items: start; }
+.cta-banner--btn-top .cta-banner__actions { margin-top: 10px; }
+.cta-banner--btn-large .btn.btn--light { padding: 1.25rem 1.375rem; letter-spacing: 0.1px; }
