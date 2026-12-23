@@ -30,7 +30,7 @@
 .section-head--center { margin-inline: auto; text-align: center; }
 
 /* ---------- Boutons (pilule + flèche) ---------- */
-.btn { display: inline-flex; align-items: center; justify-content: center; gap: 0.75rem; min-height: 46px; padding: 1.3rem 1.125rem; border: 1px solid transparent; border-radius: var(--radius-pill); font-family: var(--font-ui); font-weight: 600; font-size: 0.875rem; line-height: 1.1; letter-spacing: 0.1px; text-decoration: none; transition: background-color 0.2s, color 0.2s, border-color 0.2s; }
+.btn { display: inline-flex; align-items: center; justify-content: center; gap: 0.75rem; min-height: 46px; padding: 1.25rem 1.125rem; border: 1px solid transparent; border-radius: var(--radius-pill); font-family: var(--font-ui); font-weight: 600; font-size: 0.875rem; line-height: 1.1; letter-spacing: 0.1px; text-decoration: none; transition: background-color 0.2s, color 0.2s, border-color 0.2s; }
 .btn__icon { flex: none; width: 15px; height: 12px; transition: transform 0.2s; }
 .btn:hover .btn__icon, .link-arrow:hover .btn__icon { transform: translateX(4px); }
 .btn.btn--accent { background: var(--color-orange-strong); color: #f6f2ec; }
@@ -117,3 +117,6 @@
 @media (max-width: 47.99em) { .back-to-top { right: 1rem; bottom: 1rem; } }
 @media (prefers-reduced-motion: reduce) { .back-to-top, .back-to-top.is-visible { transition: none; transform: none; } }
 @media print { .back-to-top { display: none; } }
+
+/* Retrait de 10 px des blocs pleine largeur, comme les conteneurs Elementor de la prod */
+@media (min-width: 56em) { .split-text--stacked, .hero--text .hero__content, .section-head, .quote__figure, .soins-detail__note { padding-inline: 10px; } }

@@ -17,3 +17,4 @@
 .value-list__row dt { font-family: var(--font-serif); font-style: italic; font-size: 0.875rem; line-height: 1.1; letter-spacing: 0.1px; color: var(--color-terracotta); }
 .value-list__row dd { margin: 0; font-family: var(--font-sans); font-size: 0.9375rem; line-height: 1.5; letter-spacing: 0.1px; color: var(--color-muted); }
 @media (min-width: 56em) { .highlight__inner { grid-template-columns: minmax(0, 1fr) minmax(0, 470px); column-gap: clamp(2rem, 1rem + 3vw, 3.5rem); } }
+.highlight__main > .prose:last-child { margin-bottom: 1.5625rem; }

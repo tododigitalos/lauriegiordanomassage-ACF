@@ -1,5 +1,5 @@
 /* Bloc Introduction */
-.block--hero { --hero-img: 448px; padding-block: clamp(3rem, 1.5rem + 4vw, 5.625rem) clamp(3rem, 1.5rem + 4vw, 4.75rem); }
+.block--hero { --hero-img: 448px; padding-block: clamp(3rem, 1.5rem + 5.5vw, 5.625rem) clamp(3rem, 1.5rem + 5vw, 4.75rem); }
 .home .block--hero:first-child { --hero-img: 471px; }
 .hero__inner { display: grid; gap: var(--space-5) clamp(2rem, 1rem + 2.5vw, 3.125rem); align-items: start; }
 .hero--media .hero__inner { grid-template-columns: minmax(0, 1fr); }

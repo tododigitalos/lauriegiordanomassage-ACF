@@ -48,7 +48,7 @@ button { font: inherit; }
 /* Header, navigation, boutons et pied de page : voir layout.css */
 
 /* Texte riche */
-.prose { max-width: 70ch; }
+.prose { max-width: none; }
 .prose img { margin-block: var(--space-4); }
 .prose blockquote { margin: var(--space-4) 0; padding-left: var(--space-4); border-left: 2px solid var(--color-orange); }
 
