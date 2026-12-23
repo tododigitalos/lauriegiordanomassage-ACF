@@ -1,6 +1,9 @@
-<?php /** @var array $fields @var int $index @var string $slug */ ?>
+<?php
+/** @var array $fields @var int $index @var string $slug */
+$stacked = 'stacked' === ( $fields['layout'] ?? 'split' );
+?>
 <section <?php echo todo_acf_section_attrs( $slug, $fields, $index ); ?>>
-	<div class="container split">
+	<div class="container <?php echo $stacked ? 'split-text--stacked' : 'split'; ?>">
 		<div class="split-text__head">
 			<?php if ( ! empty( $fields['eyebrow'] ) ) : ?>
 				<p class="eyebrow"><?php echo esc_html( $fields['eyebrow'] ); ?></p>

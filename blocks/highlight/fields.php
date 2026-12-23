@@ -22,6 +22,7 @@ return [
 			'layout'       => 'table',
 			'button_label' => __( 'Ajouter un élément', 'todo-acf' ),
 			'sub_fields'   => [
+				[ 'name' => 'value', 'label' => __( 'Repère (optionnel)', 'todo-acf' ), 'type' => 'text', 'placeholder' => '2012', 'wrapper' => [ 'width' => '25' ], 'instructions' => __( 'Date ou durée affichée en italique devant l’élément (ex. Repères). Laisser vide pour une puce.', 'todo-acf' ) ],
 				[ 'name' => 'text', 'label' => __( 'Élément', 'todo-acf' ), 'type' => 'text', 'required' => 1 ],
 			],
 		],

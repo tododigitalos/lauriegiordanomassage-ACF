@@ -20,9 +20,9 @@
 	--color-sand: #f6f2ec;         /* fond de section alterné */
 	--color-line: #e6ded1;         /* filets, bordures */
 	--color-orange: #e85e26;       /* orange de marque : grands titres en italique, puces, décor (contraste ≥ 3:1, texte ≥ 24 px seulement) */
-	--color-orange-strong: #c24a18;/* fonds des boutons et du bandeau, texte blanc (4,9:1) */
-	--color-orange-text: #b8461a;  /* surtitres et petits textes orange sur fond clair (≥ 4,5:1) */
-	--color-terracotta: #9c5a36;   /* prix (≥ 4,5:1 sur crème) */
+	--color-orange-strong: #e85e26;/* fonds des boutons et du bandeau (identique à la prod ; texte blanc 3,5:1, voir README) */
+	--color-orange-text: #e85e26;  /* surtitres et numéros (identique à la prod ; 3,3:1 sur crème, voir README) */
+	--color-terracotta: #b96a43;   /* prix (identique à la prod) */
 	--color-white: #ffffff;
 
 	/* Rôles (utilisés par la base) */
@@ -48,7 +48,7 @@
 
 	/* Échelle fluide : valeur max = maquette 1440 px */
 	--fs-display-xl: clamp(2.75rem, 1.6rem + 3.6vw, 4.875rem); /* 78 px : hero */
-	--fs-display: clamp(2.125rem, 1.4rem + 2.2vw, 3.5rem);     /* 56 px : titres de section */
+	--fs-display: clamp(2.125rem, 1.6rem + 1.4vw, 2.875rem);   /* 46 px : titres de section */
 	--fs-quote: clamp(1.5rem, 1.1rem + 1.4vw, 2.5rem);         /* 40 px : citations */
 	--fs-card-title: clamp(1.375rem, 1.2rem + 0.5vw, 1.625rem);/* 26 px */
 	--fs-lead: 1.1875rem;                                      /* 19 px */

@@ -4,9 +4,11 @@
 .hero--media .hero__inner { grid-template-columns: minmax(0, 1fr); }
 @media (min-width: 56em) { .hero--media .hero__inner { grid-template-columns: 1.1fr 1fr; } }
 .hero__title { margin-bottom: var(--space-5); }
-.hero--text .hero__content { max-width: 52rem; }
+.hero--text .hero__content { max-width: 60rem; }
+.hero__prose { margin-top: var(--space-3); font-size: 1rem; }
+.hero__prose ul { margin-block: var(--space-2); }
 .hero__text { max-width: 38rem; }
 .hero__text .text-muted { margin: 0; }
 .hero__actions { margin-top: var(--space-5); }
 .hero__note { margin: clamp(1.5rem, 5vw, 4rem) 0 0; font-size: 0.8125rem; color: var(--color-muted); }
-.hero__media img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; border-radius: var(--radius); }
+.hero__media img { width: 100%; aspect-ratio: 9 / 8; object-fit: cover; border-radius: var(--radius); }

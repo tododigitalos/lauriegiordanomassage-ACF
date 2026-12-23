@@ -8,3 +8,11 @@
 .dot-list li { position: relative; padding: 0.875rem 0 0.875rem 1.25rem; border-bottom: 1px solid var(--color-line); font-family: var(--font-ui); font-size: 0.9375rem; line-height: 1.5; color: var(--color-ink); }
 .dot-list li:last-child { border-bottom: 0; }
 .dot-list li::before { content: ""; position: absolute; left: 0; top: 1.4em; width: 6px; height: 6px; border-radius: 50%; background: var(--color-orange); }
+
+/* Liste de repères : valeur en italique orange + libellé */
+.value-list { margin: var(--space-2) 0 0; }
+.value-list__row { display: grid; grid-template-columns: 5.5rem 1fr; gap: var(--space-3); align-items: baseline; padding: 0.875rem 0; border-bottom: 1px solid var(--color-line); }
+.value-list__row:last-child { border-bottom: 0; }
+.value-list__row dt { font-family: var(--font-serif); font-style: italic; font-size: 0.9375rem; color: var(--color-orange-text); }
+.value-list__row dd { margin: 0; font-family: var(--font-ui); font-size: 0.9375rem; line-height: 1.5; color: var(--color-ink); }
+@media (min-width: 56em) { .highlight__inner { grid-template-columns: 1.35fr 1fr; } }

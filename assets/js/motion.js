@@ -38,7 +38,7 @@
 		[ '.prose > *', 'up' ],
 		[ '.eyebrow, .hero__note', 'fade' ],
 		[ 'h1:not(.sr-only), h2:not(.sr-only)', 'words' ],
-		[ '.contact__list, .milestones__list, .pricing__list, .dot-list', 'rows' ],
+		[ '.contact__list, .milestones__list, .pricing__list, .dot-list, .value-list', 'rows' ],
 		[ '.soins-cards__grid, .steps__list', 'stagger' ],
 		[ '.post-list > *', 'up' ],
 		[ '.actions', 'buttons' ],
@@ -46,7 +46,7 @@
 	];
 	/* Éléments masqués par motion.css avant leur apparition (mêmes sélecteurs). */
 	var HIDDEN = '.prose > *, .eyebrow, .hero__note, h1:not(.sr-only), h2:not(.sr-only), ' +
-		'.contact__list, .milestones__list, .pricing__list, .dot-list, ' +
+		'.contact__list, .milestones__list, .pricing__list, .dot-list, .value-list, ' +
 		'.soins-cards__grid > *, .steps__list > *, .post-list > *, .actions, ' +
 		'.lead, .hero__text, .lead-muted, .contact__text, .contact__note, .contact__map, .cta-banner__lead, .highlight__box, .soins-detail__note, .text-muted';
 

@@ -11,7 +11,7 @@ $osm     = sprintf( 'https://www.openstreetmap.org/?mlat=%1$s&mlon=%2$s#map=17/%
 			<?php if ( ! empty( $fields['eyebrow'] ) ) : ?>
 				<p class="eyebrow"><?php echo esc_html( $fields['eyebrow'] ); ?></p>
 			<?php endif; ?>
-			<?php echo todo_acf_heading( todo_acf_accent( $fields['title'] ?? '' ), 2, 'display contact__title' ); ?>
+			<?php echo todo_acf_heading( todo_acf_accent( $fields['title'] ?? '' ), 0 === $index ? 1 : 2, 'display contact__title' ); ?>
 			<?php if ( ! empty( $fields['text'] ) ) : ?>
 				<p class="text-muted contact__text"><?php echo esc_html( $fields['text'] ); ?></p>
 			<?php endif; ?>

@@ -18,7 +18,7 @@ return [
 			'collapsed'    => 'field_soins-cards_cards_title',
 			'button_label' => __( 'Ajouter un soin', 'todo-acf' ),
 			'sub_fields'   => [
-				[ 'name' => 'image', 'label' => __( 'Image', 'todo-acf' ), 'type' => 'image', 'instructions' => __( 'Format 3:2, 1080 × 720 px conseillé.', 'todo-acf' ), 'wrapper' => [ 'width' => '30' ] ],
+				[ 'name' => 'image', 'label' => __( 'Image', 'todo-acf' ), 'type' => 'image', 'instructions' => __( 'Format 4:3, 1080 × 810 px conseillé.', 'todo-acf' ), 'wrapper' => [ 'width' => '30' ] ],
 				[ 'name' => 'title', 'label' => __( 'Nom du soin', 'todo-acf' ), 'type' => 'text', 'required' => 1, 'wrapper' => [ 'width' => '70' ] ],
 				[ 'name' => 'text', 'label' => __( 'Texte', 'todo-acf' ), 'type' => 'textarea', 'rows' => 2, 'new_lines' => '', 'wrapper' => [ 'width' => '70' ] ],
 				[ 'name' => 'price', 'label' => __( 'Prix', 'todo-acf' ), 'type' => 'text', 'placeholder' => 'à partir de 70 €', 'wrapper' => [ 'width' => '30' ] ],

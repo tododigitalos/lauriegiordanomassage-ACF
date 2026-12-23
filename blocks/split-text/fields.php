@@ -11,5 +11,6 @@ return [
 		[ 'name' => 'content', 'label' => __( 'Texte', 'todo-acf' ), 'type' => 'wysiwyg', 'required' => 1 ],
 		[ 'name' => 'image', 'label' => __( 'Image sous le titre (optionnelle)', 'todo-acf' ), 'type' => 'image', 'instructions' => __( 'Format 4:5 (portrait), 900 × 1125 px conseillé.', 'todo-acf' ) ],
 		todo_acf_buttons_field( 2, 'outline' ),
+		[ 'name' => 'layout', 'label' => __( 'Mise en page', 'todo-acf' ), 'type' => 'button_group', 'choices' => [ 'split' => __( 'Deux colonnes', 'todo-acf' ), 'stacked' => __( 'Une colonne', 'todo-acf' ) ], 'default_value' => 'split' ],
 	],
 ];

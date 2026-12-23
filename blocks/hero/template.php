@@ -16,14 +16,17 @@ foreach ( (array) ( $fields['buttons'] ?? [] ) as $row ) {
 			<?php if ( ! empty( $fields['eyebrow'] ) ) : ?>
 				<p class="eyebrow"><?php echo esc_html( $fields['eyebrow'] ); ?></p>
 			<?php endif; ?>
-			<?php echo todo_acf_heading( todo_acf_accent( $fields['title'] ?? '' ), $level, $image ? 'display-xl hero__title' : 'display hero__title' ); ?>
-			<?php if ( ! empty( $fields['lead'] ) || ! empty( $fields['text'] ) ) : ?>
+			<?php echo todo_acf_heading( todo_acf_accent( $fields['title'] ?? '' ), $level, 'display-xl hero__title' ); ?>
+			<?php if ( ! empty( $fields['lead'] ) || ! empty( $fields['text'] ) || ! empty( $fields['content'] ) ) : ?>
 				<div class="hero__text">
 					<?php if ( ! empty( $fields['lead'] ) ) : ?>
 						<p class="lead"><?php echo esc_html( $fields['lead'] ); ?></p>
 					<?php endif; ?>
 					<?php if ( ! empty( $fields['text'] ) ) : ?>
 						<p class="text-muted"><?php echo wp_kses( $fields['text'], [ 'br' => [] ] ); ?></p>
+					<?php endif; ?>
+					<?php if ( ! empty( $fields['content'] ) ) : ?>
+						<div class="prose hero__prose"><?php echo todo_acf_rich( $fields['content'] ); ?></div>
 					<?php endif; ?>
 				</div>
 			<?php endif; ?>

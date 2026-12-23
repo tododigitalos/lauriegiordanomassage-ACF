@@ -77,7 +77,7 @@ mon-client/
 | `highlight` — Texte et encadré | Massage en entreprise + encadré « Les bienfaits observés ». |
 | `cta-banner` — Bandeau d'appel | Bon cadeau (fond orange, décor en option). |
 | `contact` — Coordonnées et carte | Téléphone, e-mail, adresse (Réglages du site) et carte Leaflet. |
-| `milestones` — Repères | Parcours de Laurie (page À propos). |
+| `milestones` — Repères | Liste de repères pleine largeur (non utilisée : les Repères de la page À propos sont dans l'encadré du bloc Texte et encadré). |
 | `soins-detail` — Soins détaillés | Massage Suédois, Massage Californien (page Les soins). |
 | `pricing` — Tarifs | Durées et prix. |
 | `text` — Texte | Mentions légales, pages de texte. |
@@ -95,7 +95,8 @@ Fonds de section (champ commun) : Crème, Sable, Orange.
 - **Carte** : Leaflet auto-hébergé, chargé seulement avec le bloc Coordonnées ; tuiles Esri World Light Gray (sans clé) (`inc/map.php`).
 
 ## Couleurs et contraste
-L'orange de marque `#e85e26` n'atteint que 3,3:1 sur le fond crème et 3,5:1 avec du texte blanc : il est réservé aux grands titres en italique et aux éléments décoratifs. Les boutons et le bandeau utilisent `#c24a18` (texte blanc 4,9:1), les surtitres `#b8461a`, les prix `#9c5a36` (≥ 4,5:1).
+Les couleurs sont identiques à la prod (Elementor) : orange `#e85e26` pour les boutons, le bandeau, les surtitres et les numéros, terracotta `#b96a43` pour les prix.
+Écart RGAA connu (critère 3.2) : texte blanc sur orange 3,5:1 et orange sur crème 3,3:1, sous le seuil de 4,5:1 pour le texte courant. Pour corriger, il suffit de changer `--color-orange-strong` et `--color-orange-text` dans `assets/css/tokens.css` (ex. `#c24a18` et `#b8461a`).
 
 ## Menus
 - **Navigation principale** : un seul niveau (le bouton « Prendre rendez-vous » vient des Réglages du site).
