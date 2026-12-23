@@ -31,7 +31,7 @@ $address = trim( $c['street'] . ', ' . $c['city'], ', ' );
 		</div>
 		<?php if ( $map ) : ?>
 			<div class="contact__map">
-				<div class="contact__map-canvas" data-map data-lat="<?php echo esc_attr( (string) $c['lat'] ); ?>" data-lng="<?php echo esc_attr( (string) $c['lng'] ); ?>" data-label="<?php echo esc_attr( $address ); ?>" aria-hidden="true"></div>
+				<div class="contact__map-canvas" data-map data-lat="<?php echo esc_attr( (string) $c['lat'] ); ?>" data-lng="<?php echo esc_attr( (string) $c['lng'] ); ?>" data-label="<?php echo esc_attr( $address ); ?>"<?php $key = trim( (string) todo_acf_option( 'carto_key', '' ) ); echo $key ? ' data-carto-key="' . esc_attr( $key ) . '"' : ''; ?> aria-hidden="true"></div>
 			</div>
 		<?php endif; ?>
 	</div>

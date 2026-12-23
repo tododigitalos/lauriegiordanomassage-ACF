@@ -4,6 +4,13 @@ Format : [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/) · versionnage
 
 ## [Non publié]
 
+## [0.4.0] — 2026-12-23
+### Ajouté
+- Réglages du site : champ « Clé API CARTO ». Avec la clé, la carte utilise le fond CARTO de l'ancien site sur tous les domaines ; sans clé, le fond Esri.
+
+### Modifié
+- Carte : le choix du fond ne dépend plus du domaine (CARTO exige désormais une clé partout).
+
 ## [0.3.0] — 2026-12-23
 ### Ajouté
 - SEO : données structurées HealthAndBeautyBusiness (adresse, position, téléphone, e-mail, tarifs) à partir des Réglages du site ; méta `theme-color`.

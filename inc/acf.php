@@ -61,6 +61,7 @@ add_action( 'acf/init', function () {
 			$f( 'district', __( 'Quartier', 'todo-acf' ), 'text', [ 'placeholder' => 'Chantenay', 'wrapper' => [ 'width' => '30' ] ] ),
 			$f( 'lat', __( 'Latitude (carte)', 'todo-acf' ), 'number', [ 'placeholder' => '47.20253', 'step' => 'any', 'wrapper' => [ 'width' => '50' ], 'instructions' => __( 'Position du repère sur la carte. Clic droit sur le lieu dans OpenStreetMap ou Google Maps pour copier les coordonnées.', 'todo-acf' ) ] ),
 			$f( 'lng', __( 'Longitude (carte)', 'todo-acf' ), 'number', [ 'placeholder' => '-1.591194', 'step' => 'any', 'wrapper' => [ 'width' => '50' ] ] ),
+			$f( 'carto_key', __( 'Clé API CARTO (carte)', 'todo-acf' ), 'text', [ 'instructions' => __( 'Clé gratuite à demander sur carto.com/basemaps/apikey. Avec la clé : fond CARTO, comme l’ancien site ; sans clé : fond Esri. Restreindre la clé au domaine du site dans le tableau de bord CARTO.', 'todo-acf' ) ] ),
 			$f( 'notice', __( 'Mention légale des soins', 'todo-acf' ), 'text', [ 'placeholder' => 'Massages à caractère non thérapeutique et non sexuel.', 'instructions' => __( 'Affichée dans le pied de page.', 'todo-acf' ) ] ),
 			$f( 'tab_layout', __( 'En-tête et pied de page', 'todo-acf' ), 'tab' ),
 			$f( 'header_cta', __( 'Bouton du header', 'todo-acf' ), 'link', [ 'return_format' => 'array', 'instructions' => __( 'Par défaut : « Prendre rendez-vous » vers la page « contact ».', 'todo-acf' ) ] ),
