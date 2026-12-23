@@ -9,7 +9,7 @@
 .contact__row a:hover { text-decoration: underline; }
 .contact__note { margin: var(--space-5) 0 0; font-style: italic; color: var(--color-muted); }
 .contact__map-canvas { height: clamp(20rem, 38vw, 30rem); border-radius: var(--radius); overflow: hidden; background: var(--color-sand); }
-.contact__map-canvas .leaflet-tile-pane { filter: sepia(22%) saturate(105%) hue-rotate(-8deg); }
+.contact__map-canvas { filter: sepia(22%) saturate(105%) hue-rotate(-8deg) brightness(101%); } /* teinte chaude, identique à la prod */
 .contact__map-link { margin: var(--space-2) 0 0; font-size: 0.875rem; }
 .contact__map-link a { color: var(--color-muted); }
 .map-pin { width: 24px; height: 24px; background: var(--color-orange-strong); border: 3px solid var(--color-white); border-radius: 50% 50% 50% 0; transform: rotate(-45deg); box-shadow: 0 3px 8px rgba(34, 30, 26, 0.35); }

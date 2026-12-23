@@ -92,7 +92,7 @@ Fonds de section (champ commun) : Crème, Sable, Orange.
 - **Gutenberg désactivé** partout (`inc/editor.php`), y compris les styles de blocs en front (`inc/performance.php`).
 - **Commentaires désactivés** partout : front, admin, barre d'admin, API REST, pings (`inc/comments.php`).
 - **Duplication de contenu** : lien « Dupliquer » dans les listes et la barre d'admin ; la copie (brouillon) reprend sections ACF, taxonomies et métadonnées (`inc/duplicate.php`).
-- **Carte** : Leaflet auto-hébergé, chargé seulement avec le bloc Coordonnées ; tuiles Esri World Light Gray (sans clé) (`inc/map.php`).
+- **Carte** : Leaflet auto-hébergé, chargé seulement avec le bloc Coordonnées ; tuiles CARTO light_all sur le domaine de prod (comme l'ancien site), Esri World Light Gray ailleurs (CARTO refuse les domaines inconnus) (`inc/map.php`).
 
 ## Couleurs et contraste
 Les couleurs sont identiques à la prod (Elementor) : orange `#e85e26` pour les boutons, le bandeau, les surtitres et les numéros, terracotta `#b96a43` pour les prix.

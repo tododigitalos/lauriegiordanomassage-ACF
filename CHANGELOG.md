@@ -16,6 +16,7 @@ Format : [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/) · versionnage
 - Alignement sur la prod : orange `#e85e26` (boutons, bandeau, surtitres), prix `#b96a43`, fond du header `#f6f4ee`, titres de section à 46 px, titres de l'Introduction toujours en grand.
 - Proportions d'images alignées sur la prod : Introduction 9:8, cartes soins 4:3, soins détaillés 11:10.
 - Tarifs : grille dans un encadré.
+- Carte : fond CARTO « light_all » et teinte chaude identiques à la prod sur lauriegiordanomassage.com ; fond Esri sur la démo, où CARTO affiche « API KEY REQUIRED ».
 
 ## [0.1.1] — 2026-12-12
 ### Corrigé
