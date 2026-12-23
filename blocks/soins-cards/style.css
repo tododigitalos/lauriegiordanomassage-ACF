@@ -1,12 +1,12 @@
 /* Bloc Cartes soins */
-.soins-cards__grid { list-style: none; margin: 0; padding: 0; display: grid; gap: clamp(1.25rem, 3vw, 2.5rem); }
+.soins-cards__grid { list-style: none; margin: 0; padding: 0; display: grid; gap: clamp(1.25rem, 2.5vw, 2.1875rem); }
 @media (min-width: 48em) { .soins-cards__grid { grid-template-columns: repeat(2, 1fr); } }
 .soin-card { display: flex; flex-direction: column; overflow: hidden; background: var(--color-cream); border: 1px solid var(--color-line); border-radius: var(--radius); }
-.soin-card__media img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; }
-.soin-card__body { display: flex; flex: 1; flex-direction: column; padding: clamp(1.5rem, 3vw, 2rem) clamp(1.5rem, 3vw, 2rem) 2.5rem; }
-.soin-card__title { margin: 0 0 var(--space-3); font-size: 1.625rem; font-weight: 400; line-height: 1.1; letter-spacing: 0.1px; }
+.soin-card__media img { width: 100%; height: auto; aspect-ratio: 567 / 430; object-fit: cover; }
+.soin-card__body { display: flex; flex: 1; flex-direction: column; padding: 1.9375rem 2rem 2.5rem; }
+.soin-card__title { margin: 0 0 1rem; font-size: 1.625rem; font-weight: 400; line-height: 1.1; letter-spacing: 0.1px; }
 .soin-card__title .num { margin-right: 0.35em; font-size: 0.9375rem; }
 .soin-card__text { margin: 0 0 var(--space-5); padding-bottom: var(--space-5); border-bottom: 1px solid var(--color-line); font-size: 1.0625rem; line-height: 1.7; letter-spacing: 0.1px; color: var(--color-muted); }
 .soin-card__price { margin: 0 0 var(--space-3); font-family: var(--font-serif); font-size: 1.1875rem; line-height: 1.1; color: var(--color-terracotta); }
 .soin-card__note { margin: 0; font-style: italic; font-size: 0.875rem; line-height: 1.7; letter-spacing: 0.1px; color: var(--color-muted); }
-.block--soins-cards .actions--center { margin-top: clamp(2rem, 5vw, 4rem); }
+.block--soins-cards .actions--center { margin-top: 2.5rem; }

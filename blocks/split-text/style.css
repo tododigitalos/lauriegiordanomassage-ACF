@@ -1,9 +1,11 @@
-/* Bloc Texte en deux colonnes */
+/* Bloc Texte en deux colonnes (mesures de la prod : colonnes 452 / 659 px, 60 px d'écart) */
 .split-text__title { --title-default: 44px; }
-.split-text--stacked .split-text__body .prose { max-width: 48rem; }
-.split-text--stacked .split-text__title { --title-default: 32px; margin-top: var(--space-4); line-height: 1.3; letter-spacing: -0.3px; }
-.split-text--stacked .split-text__body { padding-top: var(--space-5); }
-.split-text__body { padding-top: var(--space-5); }
+.split-text__body { padding-top: 10px; }
 .split-text__media { margin-top: var(--space-5); }
 .split-text__media img { width: 100%; aspect-ratio: 4 / 5; object-fit: cover; border-radius: var(--radius); }
+/* Une colonne (Le fil rouge) */
+.split-text--stacked .split-text__title { --title-default: 32px; margin-bottom: 3.375rem; line-height: 1.3; letter-spacing: -0.3px; }
+.split-text--stacked .split-text__body { padding-top: 0; }
+.split-text--stacked .actions { margin-top: 5.25rem; }
+.split-text--stacked .btn.btn--outline { padding: 1.3rem 1.0625rem; }
 @media (max-width: 55.99em) { .split-text__body { padding-top: 0; } }
