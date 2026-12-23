@@ -11,7 +11,7 @@ return [
 		[ 'name' => 'title', 'label' => __( 'Titre', 'todo-acf' ), 'type' => 'textarea', 'rows' => 2, 'new_lines' => '', 'required' => 1, 'instructions' => todo_acf_accent_help(), 'wrapper' => [ 'width' => '60' ] ],
 		[ 'name' => 'content', 'label' => __( 'Texte', 'todo-acf' ), 'type' => 'wysiwyg' ],
 		todo_acf_buttons_field( 2, 'outline' ),
-		[ 'name' => 'box_width', 'label' => __( 'Encadré : largeur (px, grand écran)', 'todo-acf' ), 'type' => 'number', 'min' => 300, 'max' => 700, 'placeholder' => '470', 'wrapper' => [ 'width' => '30' ] ],
+		[ 'name' => 'box_width', 'label' => __( 'Encadré : largeur (px, grand écran)', 'todo-acf' ), 'type' => 'number', 'min' => 300, 'max' => 700, 'placeholder' => '473', 'wrapper' => [ 'width' => '30' ] ],
 		[ 'name' => 'box_title', 'label' => __( 'Encadré : titre', 'todo-acf' ), 'type' => 'text', 'placeholder' => 'Les bienfaits observés', 'wrapper' => [ 'width' => '50' ] ],
 		[ 'name' => 'box_text', 'label' => __( 'Encadré : texte (optionnel)', 'todo-acf' ), 'type' => 'text', 'wrapper' => [ 'width' => '50' ] ],
 		[
