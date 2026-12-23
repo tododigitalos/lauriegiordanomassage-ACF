@@ -8,6 +8,9 @@ Format : [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/) · versionnage
 ### Ajouté
 - Réglages du site : champ « Clé API CARTO ». Avec la clé, la carte utilise le fond CARTO de l'ancien site sur tous les domaines ; sans clé, le fond Esri.
 
+### Ajouté (suite)
+- Miniature du thème (`screenshot.png`, 1200 × 900) pour Apparence › Thèmes.
+
 ### Modifié
 - Carte : le choix du fond ne dépend plus du domaine (CARTO exige désormais une clé partout).
 
