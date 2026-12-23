@@ -5,6 +5,9 @@ Format : [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/) · versionnage
 ## [Non publié]
 
 ## [0.2.0] — 2026-12-23
+### Corrigé
+- Déploiement : `ssh-keyscan` réessaie jusqu'à 5 fois (échecs ponctuels de connexion au serveur).
+
 ### Ajouté
 - Champ commun « Taille du titre (px) » sur toutes les sections.
 - Introduction : hauteur de l'image ; Texte et encadré : largeur de l'encadré ; Bandeau d'appel : taille et alignement du bouton (réglages par page, comme la prod).
@@ -19,6 +22,7 @@ Format : [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/) · versionnage
 - Alignement sur la prod : orange `#e85e26` (boutons, bandeau, surtitres), prix `#b96a43`, fond du header `#f6f4ee`, titres de section à 46 px, titres de l'Introduction toujours en grand.
 - Proportions d'images alignées sur la prod : Introduction 9:8, cartes soins 4:3, soins détaillés 11:10.
 - Tarifs : grille dans un encadré.
+- Header et pied de page : marges, tailles du logo, du menu et du bouton de la prod.
 - Typographie alignée sur les valeurs de la prod (tailles, graisses, interlignes, approches, couleurs) pour chaque élément : surtitres, titres, textes, listes, boutons, menu, pied de page.
 - Conteneur à 1170 px et colonnes aux proportions de la prod.
 - Carte : fond CARTO « light_all » et teinte chaude identiques à la prod sur lauriegiordanomassage.com ; fond Esri sur la démo, où CARTO affiche « API KEY REQUIRED ».

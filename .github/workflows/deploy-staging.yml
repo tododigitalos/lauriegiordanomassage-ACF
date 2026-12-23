@@ -40,7 +40,8 @@ jobs:
           install -m 700 -d ~/.ssh
           printf '%s\n' "$SSH_PRIVATE_KEY" > ~/.ssh/id_deploy
           chmod 600 ~/.ssh/id_deploy
-          ssh-keyscan -p "${SSH_PORT:-22}" -H "$SSH_HOST" >> ~/.ssh/known_hosts
+          for i in 1 2 3 4 5; do ssh-keyscan -T 15 -p "${SSH_PORT:-22}" -H "$SSH_HOST" >> ~/.ssh/known_hosts && break; echo "ssh-keyscan : nouvel essai ($i)"; sleep 10; done
+          test -s ~/.ssh/known_hosts
 
       - name: Vérifier le dossier distant
         env:
