@@ -4,6 +4,10 @@ Format : [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/) · versionnage
 
 ## [Non publié]
 
+## [0.4.1] — 2026-12-23
+### Modifié
+- Animations : les éléments apparaissent plus tôt au défilement (dès 95 % de la hauteur de l'écran au lieu de 80 %), presque sans pause (50 ms au lieu de 200 ms, 80 ms entre éléments au lieu de 120 ms) et à vitesse normale (au lieu de 0,7×).
+
 ## [0.4.0] — 2026-12-23
 ### Ajouté
 - Réglages du site : champ « Clé API CARTO ». Avec la clé, la carte utilise le fond CARTO de l'ancien site sur tous les domaines ; sans clé, le fond Esri.

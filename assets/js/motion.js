@@ -100,7 +100,7 @@
 	}
 
 	/* Vitesse de lecture des effets : 1 = durées ci-dessous, 0.7 = 30 % plus lent (réglage du 10 déc. 2026). */
-	var SPEED = 0.7;
+	var SPEED = 1;
 
 	/* Effets : chacun renvoie une animation en pause, lancée à l'entrée dans l'écran. */
 	var EFFECTS = {
@@ -197,18 +197,18 @@
 		el.style.opacity = 1;
 	});
 
-	/* Apparition : un élément ne démarre qu'une fois bien entré dans l'écran (son haut à 80 % de la hauteur),
-	   après un court temps de pause ; ceux qui entrent ensemble se suivent à 90 ms d'écart.
+	/* Apparition : un élément démarre dès qu'il entre dans l'écran (son haut à 95 % de la hauteur),
+	   presque sans pause ; ceux qui entrent ensemble se suivent à 80 ms d'écart.
 	   Rembobinage : quand on remonte et que l'élément repasse sous ce seuil, l'effet se rejoue à l'envers
 	   (deux fois plus vite), prêt à se rejouer à la prochaine descente. */
 	targets.sort(function (a, b) { return a.compareDocumentPosition(b) & Node.DOCUMENT_POSITION_FOLLOWING ? -1 : 1; });
 	ScrollTrigger.batch(targets, {
-		start: 'top 80%',
+		start: 'top 95%',
 		interval: 0.1,
 		onEnter: function (batch) {
 			batch.forEach(function (el, i) {
 				if (el._wait) { el._wait.kill(); }
-				el._wait = gsap.delayedCall(0.2 + i * 0.12, function () { el._motion.timeScale(SPEED).play(); });
+				el._wait = gsap.delayedCall(0.05 + i * 0.08, function () { el._motion.timeScale(SPEED).play(); });
 			});
 		},
 	});
@@ -224,7 +224,7 @@
 		}
 	});
 
-	/* Bas de page : un élément trop bas pour que son haut atteigne jamais 80 % de l'écran (page courte, dernier
+	/* Bas de page : un élément trop bas pour que son haut atteigne jamais 95 % de l'écran (page courte, dernier
 	   paragraphe) apparaît quand on arrive en bas, ou dès le chargement si la page ne défile pas. */
 	function flushBottom() {
 		if (window.scrollY + window.innerHeight < d.documentElement.scrollHeight - 2) { return; }
