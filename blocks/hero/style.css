@@ -2,7 +2,7 @@
 .block--hero { padding-block: clamp(3rem, 6vw, 5.5rem) clamp(4rem, 8vw, 7.5rem); }
 .hero__inner { display: grid; gap: var(--space-6) clamp(2rem, 6vw, 5rem); align-items: center; }
 .hero--media .hero__inner { grid-template-columns: minmax(0, 1fr); }
-@media (min-width: 56em) { .hero--media .hero__inner { grid-template-columns: 1.1fr 1fr; } }
+@media (min-width: 56em) { .hero--media .hero__inner { grid-template-columns: 1.3fr 1fr; } }
 .hero__title { margin-bottom: var(--space-5); }
 .hero--text .hero__content { max-width: 60rem; }
 .hero__prose { margin-top: var(--space-3); font-size: 1rem; }

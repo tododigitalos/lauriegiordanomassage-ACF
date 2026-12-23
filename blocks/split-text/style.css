@@ -1,6 +1,6 @@
 /* Bloc Texte en deux colonnes */
 .split-text__title { font-size: clamp(2rem, 1.6rem + 1.2vw, 2.75rem); }
-.split-text--stacked { max-width: calc(48rem + 2 * var(--gutter)); margin-inline: 0; }
+.split-text--stacked > * { max-width: 48rem; }
 .split-text--stacked .split-text__title { margin-top: var(--space-4); }
 .split-text--stacked .split-text__body { padding-top: var(--space-5); }
 .split-text__body { padding-top: var(--space-5); }
