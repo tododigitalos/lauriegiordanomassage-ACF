@@ -20,7 +20,7 @@
 .num { font-family: var(--font-serif); font-style: italic; font-weight: 400; color: var(--color-orange-text); }
 
 /* Section en deux colonnes : titre à gauche, contenu à droite */
-.split { display: grid; gap: var(--space-5) clamp(2rem, 6vw, 6rem); }
+.split { display: grid; gap: var(--space-5) clamp(2rem, 4vw, 3.25rem); }
 @media (min-width: 56em) { .split { grid-template-columns: 5fr 7fr; align-items: start; } .split--even { grid-template-columns: 1fr 1fr; } }
 .section-head { margin-bottom: clamp(2rem, 4vw, 3.5rem); max-width: 50rem; }
 .section-head--center { margin-inline: auto; text-align: center; }
