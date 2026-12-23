@@ -121,3 +121,19 @@
 
 /* Retrait de 10 px des blocs pleine largeur, comme les conteneurs Elementor de la prod */
 @media (min-width: 56em) { .split-text--stacked, .hero--text .hero__content, .section-head, .quote__figure, .soins-detail__note { padding-inline: 10px; } }
+
+/* Header et pied de page : dimensions relevées sur la prod */
+@media (min-width: 64em) {
+	.site-header__inner { padding-inline: 20px 10px; }
+	.site-nav { gap: 21px; }
+	.site-nav__list { gap: 0; }
+	.site-nav__list a { padding-inline: 18px; min-height: 41px; }
+	.site-header .btn { min-height: 0; padding: 0.8625rem 1.125rem; }
+	.site-footer { padding-block: 4.4375rem 4.625rem; }
+	.site-footer > .container { padding-left: 10px; }
+	.site-footer__links { gap: 0; }
+	.site-footer__links a { min-height: 51px; padding: 0 20px; }
+	.site-footer__bottom { margin-top: 1.75rem; }
+}
+.site-logo--header .site-logo__img { height: 36px; width: auto; }
+.site-logo--footer .site-logo__img { height: 52px; width: auto; }
